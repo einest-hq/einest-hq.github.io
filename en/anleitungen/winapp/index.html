@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>User manual for the eiNest analysis software – eiNest</title>
+  <meta name="description" content="User manual for the eiNest analysis software – installation, language, data import from the SD card, Transponder Management, Animal List and Analysis.">
+  <link rel="canonical" href="https://einest-hq.github.io/en/anleitungen/winapp/">
+  
+  <link rel="alternate" hreflang="de" href="https://einest-hq.github.io/anleitungen/winapp/">
+  <link rel="alternate" hreflang="en" href="https://einest-hq.github.io/en/anleitungen/winapp/">
+  <link rel="alternate" hreflang="fr" href="https://einest-hq.github.io/fr/anleitungen/winapp/">
+  <link rel="alternate" hreflang="x-default" href="https://einest-hq.github.io/anleitungen/winapp/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="eiNest">
+  <meta property="og:title" content="User manual for the eiNest analysis software – eiNest">
+  <meta property="og:description" content="User manual for the eiNest analysis software – installation, language, data import from the SD card, Transponder Management, Animal List and Analysis.">
+  <meta property="og:url" content="https://einest-hq.github.io/en/anleitungen/winapp/">
+  <meta property="og:image" content="https://einest-hq.github.io/assets/images/link-vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="eiNest – egg counting made easy">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <meta name="theme-color" content="#2b2f66">
+  <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../assets/icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script type="module" src="../../../assets/js/main.js"></script>
+</head>
+<body data-page="/en/anleitungen/winapp/" data-title="User manual for the eiNest analysis software" data-lang="en" data-template="manual" data-build="b51b0bc 2026-12-12">
+  <a class="skip-link" href="#inhalt">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="../../../en/" aria-label="eiNest – to the home page">
+        <img class="brand__logo" src="../../../assets/images/logo.png" alt="eiNest – egg counting made easy" width="247" height="95">
+      </a>
+      <p class="site-header__tagline">The <em>e</em>lectron<em>i</em>c trap <em>nest</em> system</p>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <div class="nav__inner"><a class="nav__brand" href="../../../en/" tabindex="-1" aria-hidden="true"><img src="../../../assets/images/logo.png" alt="" width="247" height="95"></a><button type="button" class="nav__toggle" popovertarget="nav-menu"><span class="nav__burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="visually-hidden">Menu: </span><span class="nav__current">Software manual</span></button>
+        <div class="nav__menu" id="nav-menu" popover>
+          <button type="button" class="nav__dismiss" popovertarget="nav-menu" popovertargetaction="hide" tabindex="-1" aria-hidden="true"></button>
+          <div class="nav__panel"><ul class="nav__list"><li><a href="../../../en/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7M6 9v11h12V9M10 20v-5.5h4V20"/></svg>Home</a></li><li><a href="../../../en/funktionsweise/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.4v7.2l5.6-3.6z"/></svg>How it works</a></li><li><a href="../../../en/produkt/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-2.7 0-4.7 3.7-4.7 6.8 0 2.8 2 4.6 4.7 4.6s4.7-1.8 4.7-4.6c0-3.1-2-6.8-4.7-6.8z"/><path d="M3.5 12.5c.5 4.8 3.9 8 8.5 8s8-3.2 8.5-8"/></svg>Product</a></li><li><a href="../../../en/software/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4M8 13v-2.5M12 13V7.5M16 13V9.5"/></svg><span class="nav__label">Analysis software</span><span class="nav__short" aria-hidden="true">Software</span></a></li><li><a href="../../../en/anleitungen/" class="is-active"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-1.8-1.4-4.6-2-8-1.8v13.2c3.4-.2 6.2.4 8 1.8 1.8-1.4 4.6-2 8-1.8V4.7c-3.4-.2-6.2.4-8 1.8zM12 6.5v13.2"/></svg>Manuals</a><span class="nav-indicator" aria-hidden="true"></span></li><li><a href="../../../en/bruteikarton/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.3 12 4.3l8.5 4v8L12 20.3l-8.5-4zM3.5 8.3l8.5 4 8.5-4M12 12.3v8"/></svg><span class="nav__label">Hatching egg boxes</span><span class="nav__short" aria-hidden="true">Egg boxes</span></a></li><li><a href="../../../en/kontakt/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.6 7.6 8.4 6 8.4-6"/></svg>Contact</a></li></ul><div class="nav__foot"><p class="nav__legal"><a href="../../../en/impressum/">Legal notice</a><a href="../../../en/datenschutz/">Privacy policy</a></p><details class="nav__langs"><summary aria-label="Language: English (EN)"><span class="lang-switch__flag lang-switch__flag--en" aria-hidden="true"></span>EN</summary><ul><li><a href="../../../anleitungen/winapp/?lang=de" hreflang="de" lang="de"><span class="lang-switch__flag lang-switch__flag--de" aria-hidden="true"></span>Deutsch</a></li><li><span aria-current="true" lang="en"><span class="lang-switch__flag lang-switch__flag--en" aria-hidden="true"></span>English</span></li><li><a href="../../../fr/anleitungen/winapp/" hreflang="fr" lang="fr"><span class="lang-switch__flag lang-switch__flag--fr" aria-hidden="true"></span>Français</a></li></ul></details></div></div>
+        </div><button type="button" class="lang-toggle" popovertarget="lang-menu" aria-label="Language: English (EN)">EN</button><ul class="lang-switch" id="lang-menu" popover aria-label="Language"><li><a href="../../../anleitungen/winapp/?lang=de" hreflang="de" lang="de" title="Deutsch" data-lang-choice><span class="lang-switch__face" aria-hidden="true"><span class="lang-switch__code">DE</span><span class="lang-switch__flag lang-switch__flag--de"></span></span><span class="lang-switch__name">Deutsch</span></a></li><li><span aria-current="true" lang="en" title="English"><span class="lang-switch__face" aria-hidden="true"><span class="lang-switch__code">EN</span><span class="lang-switch__flag lang-switch__flag--en"></span></span><span class="lang-switch__name">English</span></span><span class="nav-indicator" aria-hidden="true"></span></li><li><a href="../../../fr/anleitungen/winapp/" hreflang="fr" lang="fr" title="Français" data-lang-choice><span class="lang-switch__face" aria-hidden="true"><span class="lang-switch__code">FR</span><span class="lang-switch__flag lang-switch__flag--fr"></span></span><span class="lang-switch__name">Français</span></a></li></ul></div>
+    </nav>
+  </header>
+  
+  <main id="inhalt" class="site-main site-main--manual">
+<div class="manual"><nav class="manual__toc" aria-label="Contents"><details class="manual__toc-details"><summary class="manual__toc-title">Contents</summary><ol><li><a href="#1-funktionsbeschreibung">1. Description of functions</a></li><li><a href="#2-installation">2. Installation</a></li><li><a href="#3-einstellung-der-sprache">3. Setting the language</a></li><li><a href="#4-datenimport">4. Data import</a></li><li><a href="#5-transponderverwaltung">5. Transponder Management</a></li><li><a href="#6-tierliste-und-auswertung">6. Animal List and Analysis</a></li><li><a href="#kontakt">Contact</a></li></ol></details><button type="button" class="button button--ghost manual__print" data-print hidden>Print page</button></nav><div class="manual__body"><section class="block block--text" id="anl-winapp-01" data-block="anl-winapp-01"><div class="block__inner"><h1 id="bedienungsanleitung-der-auswertesoftware-einest">User manual for the eiNest analysis software</h1>
+<p>Version 2.1.0 · As of 09/2026</p>
+<p>When you purchase the electronic trap nest system (eiNest), you also receive the free eiNest analysis software
+described here for the user-friendly analysis and graphical presentation of the laying performance data collected
+with the eiNest.</p>
+</div></section>
+<section class="block block--text" id="anl-winapp-02" data-block="anl-winapp-02"><div class="block__inner"><h2 id="1-funktionsbeschreibung">1. Description of functions</h2>
+<p>With the eiNest analysis software, you can clearly present and analyse the laying performance data collected with the
+eiNest and saved on the SD card. The analysis can be sorted and filtered by a wide range of criteria.</p>
+<p>Independently of this, the data saved on the SD card in the file <code class="nowrap">eggs.txt</code> can also be analysed according to your own
+needs with Excel or similar programs.</p>
+</div></section>
+<section class="block block--text" id="anl-winapp-03" data-block="anl-winapp-03"><div class="block__inner"><h2 id="2-installation">2. Installation</h2>
+<p>Install the eiNest analysis software on your Windows PC by double-clicking the Windows installation file (for example
+<code>eiNest - v2.2.0 - ….msi</code>). The installation wizard guides you through the installation.</p>
+<p>After installation, start the program by double-clicking the eiNest icon on your desktop.</p>
+</div></section>
+<section class="block block--text" id="anl-winapp-04" data-block="anl-winapp-04"><div class="block__inner"><h2 id="3-einstellung-der-sprache">3. Setting the language</h2>
+<p>Clicking “Version” at the very top right opens a bar with further functions. There, click “Language” and choose
+between German, English and French.</p>
+</div></section>
+<section class="block block--text" id="anl-winapp-05" data-block="anl-winapp-05"><div class="block__inner"><h2 id="4-datenimport">4. Data import</h2>
+<p>The data import from the SD cards starts automatically as soon as an SD card is inserted in the PC while the program is
+open. The import – also from several SD cards – can take place at intervals of your choice.</p>
+<p>Every SD card automatically receives an identification code the first time it is used in the eiNest. This FeedCode is
+in the first line of the file <code class="nowrap">eggs.txt</code>. With this code, the eiNest analysis software recognises every SD card used
+unambiguously, so that no data is imported twice or several times. This is why, with several eiNests and several SD
+cards, the cards can be swapped between each other without any problems.</p>
+<p><strong>Important:</strong> The identification code on the SD card must neither be deleted nor changed.</p>
+</div></section>
+<section class="block block--media" id="anl-winapp-06" data-block="anl-winapp-06"><div class="block__inner"><div class="media"><div class="media__text"><h2 id="5-transponderverwaltung">5. Transponder Management</h2>
+<p>After the data import from the SD card, the respective animal is assigned to the individual transponder numbers. To do
+this, switch to Transponder Management and, in the left-hand column, select one of the listed transponders that have
+not yet been assigned.</p>
+<p>When assigning, first enter the year (in the format YY) and then, for example, the ring number in a format of your
+choice. After the year has been entered, the box at the start of the line takes on the ring colour of the year group
+according to the BDRG.</p>
+<p>If you keep several breeds, it has proved useful to add a breed code as well, so that you can later also filter and
+sort by breed. Example: <code class="nowrap">24-CB163-VW</code> (hatched 2024, ring number CB163, VW for Vorwerk chicken).</p>
+<p>For transponders that have already been assigned, you can also add the breed code later or change the year and ring
+number.</p>
+</div><div class="media__art art"><figure class="app-embed" data-app="{&quot;view&quot;:&quot;transponders&quot;,&quot;period&quot;:&quot;all&quot;,&quot;share&quot;:&quot;demo&quot;,&quot;tour&quot;:[{&quot;action&quot;:&quot;type&quot;,&quot;target&quot;:&quot;ring:010&quot;,&quot;value&quot;:&quot;26-AB002-VW&quot;,&quot;text&quot;:&quot;For the not yet assigned transponder &lt;strong&gt;010&lt;/strong&gt;, first enter the year, then the ring number and breed code, for example &lt;strong&gt;&lt;span class=\&quot;nowrap\&quot;&gt;26-AB002-VW&lt;/span&gt;&lt;/strong&gt;. The box changes colour as soon as the year is entered.&quot;,&quot;demo&quot;:&quot;First the year, then ring and breed – right after the year, the box shows the ring colour of the year group.&quot;},{&quot;action&quot;:&quot;click&quot;,&quot;target&quot;:&quot;apply:010&quot;,&quot;text&quot;:&quot;Click &lt;strong&gt;Apply&lt;/strong&gt;: the transponder is assigned to the animal.&quot;,&quot;demo&quot;:&quot;One click, and transponder 010 belongs to hen &lt;span class=\&quot;nowrap\&quot;&gt;26-AB002-VW&lt;/span&gt;.&quot;},{&quot;action&quot;:&quot;show&quot;,&quot;target&quot;:&quot;transponder:010&quot;,&quot;text&quot;:&quot;Transponder 010 is now on the right. You can still change the year, ring number and breed code here later.&quot;,&quot;demo&quot;:&quot;On the right with the assigned transponders. Made a typo? Ring number and breed can be changed here at any time.&quot;}],&quot;info&quot;:[{&quot;at&quot;:&quot;transponder:007&quot;,&quot;title&quot;:&quot;Free transponders&quot;,&quot;text&quot;:&quot;On the left are transponders that have reported in the nest but do not belong to an animal yet – including those of checked-out animals.&quot;},{&quot;at&quot;:&quot;transponder:001&quot;,&quot;title&quot;:&quot;Ring colour&quot;,&quot;text&quot;:&quot;The box shows the ring colour of the year group according to the BDRG.&quot;}]}"><div class="app-embed__frame" style="aspect-ratio: 1233 / 904"><img class="app-embed__fallback" src="../../../assets/images/software-transponderverwaltung.jpg" alt="Transponder Management" width="1233" height="904" loading="lazy" decoding="async"></div><figcaption>Transponder Management: transponders not yet assigned on the left, assigned transponders on the right</figcaption></figure>
+</div></div></div></section>
+<section class="block block--text" id="anl-winapp-07" data-block="anl-winapp-07"><div class="block__inner"><h2 id="6-tierliste-und-auswertung">6. Animal List and Analysis</h2>
+<p>The left-hand column of the animal list contains all animals to which a transponder has been assigned in Transponder
+Management. For each animal, the following is shown: the ring colour of the year group according to the BDRG, the
+animal ID given in Transponder Management (for example <code class="nowrap">24-CB163-VW</code>), the transponder number and, at the end of the
+bar chart, the number of eggs laid in the selected period.</p>
+<p>The list can be shown for the following periods; you choose the desired date with the calendar sheet shown in each
+case:</p>
+<ul>
+<li>Entire period</li>
+<li>Year</li>
+<li>Month</li>
+<li>Week</li>
+<li>Custom period</li>
+</ul>
+<p>It can be sorted by:</p>
+<ul>
+<li>Number of eggs, descending or ascending</li>
+<li>Ring No., descending or ascending</li>
+<li>Transponder No., descending or ascending</li>
+</ul>
+<p>In the “Search/Filter” field, you can search and filter by criteria of your choice, for example by year, ring number,
+transponder number or breed code.</p>
+<figure class="app-embed" data-app="{&quot;view&quot;:&quot;evaluation&quot;,&quot;period&quot;:&quot;all&quot;,&quot;share&quot;:&quot;demo&quot;,&quot;select&quot;:&quot;001&quot;,&quot;tour&quot;:[{&quot;action&quot;:&quot;select&quot;,&quot;target&quot;:&quot;period&quot;,&quot;value&quot;:&quot;week&quot;,&quot;text&quot;:&quot;Choose &lt;strong&gt;Week&lt;/strong&gt; as the period: the list only counts the eggs of this week.&quot;,&quot;demo&quot;:&quot;Only this week: you can see at a glance who is busy at the moment – and who is taking a break.&quot;},{&quot;action&quot;:&quot;select&quot;,&quot;target&quot;:&quot;sort&quot;,&quot;value&quot;:&quot;ringAsc&quot;,&quot;text&quot;:&quot;Sort by &lt;strong&gt;Ring No. ▲&lt;/strong&gt;.&quot;,&quot;demo&quot;:&quot;Sorted by ring number, the year groups stay together, with the oldest hens at the top.&quot;},{&quot;action&quot;:&quot;type&quot;,&quot;target&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;CB&quot;,&quot;text&quot;:&quot;Type &lt;strong&gt;CB&lt;/strong&gt; into the “Search/Filter” field: the hens with CB in their ring number remain.&quot;,&quot;demo&quot;:&quot;Two letters are enough: the list filters as you type.&quot;},{&quot;action&quot;:&quot;click&quot;,&quot;target&quot;:&quot;hen:005&quot;,&quot;text&quot;:&quot;Click a hen, for example &lt;strong&gt;&lt;span class=\&quot;nowrap\&quot;&gt;24-CB152-VW&lt;/span&gt;&lt;/strong&gt;: her laid eggs and her laying performance appear on the right.&quot;,&quot;demo&quot;:&quot;&lt;span class=\&quot;nowrap\&quot;&gt;24-CB152-VW&lt;/span&gt; is the most reliable layer in the flock: never more than a good eight days' break.&quot;}],&quot;info&quot;:[{&quot;at&quot;:&quot;period&quot;,&quot;title&quot;:&quot;Period&quot;,&quot;text&quot;:&quot;Entire period, year, month, week or a custom period. Use the arrows to move forwards and backwards.&quot;},{&quot;at&quot;:&quot;checkout&quot;,&quot;title&quot;:&quot;Check out animal&quot;,&quot;text&quot;:&quot;After loss, sale or slaughter. The animal's data is kept, and the transponder becomes free.&quot;},{&quot;at&quot;:&quot;change-transponder&quot;,&quot;title&quot;:&quot;Change transponder&quot;,&quot;text&quot;:&quot;After loss or a defect, the animal gets a new transponder from a cut-off date.&quot;},{&quot;at&quot;:&quot;chart&quot;,&quot;title&quot;:&quot;Laying performance&quot;,&quot;text&quot;:&quot;Eggs per calendar week; “Trend” shows or hides the trend line.&quot;}]}"><div class="app-embed__frame" style="aspect-ratio: 1233 / 902"><img class="app-embed__fallback" src="../../../assets/images/software-tierliste.jpg" alt="Animal List and Analysis" width="1233" height="902" loading="lazy" decoding="async"></div><figcaption>Animal List and Analysis with a selected hen</figcaption></figure>
+<p>When you select an animal, its laying performance data appears in the right-hand column: at the top, a calendar with
+the date and time of every egg laid, at the bottom, a chart with the laying performance per calendar week. With the
+“Trend” option, you show or hide a trend line.</p>
+<p>At the top of the right-hand column are the functions “Check out animal” and “Change transponder”:</p>
+<ul>
+<li><strong>Check out animal:</strong> Animals are checked out permanently and irrevocably, for example after loss, sale or
+slaughter. From the day of check-out, the transponder number can be given to a new animal again. The data collected
+so far for the checked-out animal is kept in the database; from the day of check-out, the animal is listed under
+“Checked-out Animals”.</li>
+<li><strong>Change transponder:</strong> An animal is assigned a new transponder, for example after loss or a defect of its previous
+transponder.</li>
+</ul>
+<p>In the top row, to the right of Transponder Management, are the checkboxes for showing and hiding the
+“Misdetections” and the “Checked-out Animals”, as well as a button for the coordinated data export to a higher-level
+breeding book software that is under development.</p>
+</div></section>
+<section class="block block--text" id="anl-winapp-08" data-block="anl-winapp-08"><div class="block__inner"><h2 id="kontakt">Contact</h2>
+<p>eiNest · Dorfstraße 12 · 09322 Penig<br>Email: <a data-contact="&gt;2:=E@i6:}6DEo8&gt;I]56">eiNest<span class="contact-gap"> · </span>@<span class="contact-gap"> · </span>gmx<span class="contact-gap"> · </span>.de</a> · Phone: <a class="contact-tel" data-contact="E6=iZch`fafdagha_">+49 17<span class="contact-gap"> · </span>2 75<span class="contact-gap"> · </span>28<span class="contact-gap"> · </span>92<span class="contact-gap"> · </span>0</a></p>
+</div></section>
+</div></div>
+  </main>
+  <footer class="site-footer">
+<section class="block block--cards" id="fuss-01" data-block="fuss-01"><div class="block__inner"><div class="cards"><article class="card"><h3 id="einest">eiNest</h3>
+<p>The electronic trap nest system with analysis software for managing your flock and its laying performance.</p>
+</article><article class="card"><h3 id="kontakt-2">Contact</h3>
+<p>eiNest · Dorfstraße 12 · 09322 Penig<br>Email: <a data-contact="&gt;2:=E@i6:}6DEo8&gt;I]56">eiNest<span class="contact-gap"> · </span>@<span class="contact-gap"> · </span>gmx<span class="contact-gap"> · </span>.de</a><br>Phone: <a class="contact-tel" data-contact="E6=iZch`fafdagha_">+49 17<span class="contact-gap"> · </span>2 75<span class="contact-gap"> · </span>28<span class="contact-gap"> · </span>92<span class="contact-gap"> · </span>0</a></p>
+</article></div></div></section>
+<section class="block block--text footer-legal" id="fuss-02" data-block="fuss-02"><div class="block__inner"><ul>
+<li>© eiNest</li>
+<li><a href="../../../en/impressum/">Legal notice</a></li>
+<li><a href="../../../en/datenschutz/">Privacy policy</a></li>
+<li><a href="../../../en/widerruf/">Right of withdrawal</a></li>
+</ul>
+</div></section>
+
+  </footer>
+  <button type="button" class="to-top" aria-label="Back to top" title="Back to top" hidden>
+    <svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><circle class="to-top__progress" cx="24" cy="24" r="22" pathLength="100"/></svg>
+    <svg class="to-top__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+  </button>
+</body>
+</html>

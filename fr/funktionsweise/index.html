@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fonctionnement – eiNest</title>
+  <meta name="description" content="Expliqué en trois étapes – l'eiNest reconnaît chaque poule et enregistre chaque œuf, vous marquez les œufs lors du ramassage des œufs, et sur le PC vous voyez la performance de ponte de chaque poule.">
+  <link rel="canonical" href="https://einest-hq.github.io/fr/funktionsweise/">
+  
+  <link rel="alternate" hreflang="de" href="https://einest-hq.github.io/funktionsweise/">
+  <link rel="alternate" hreflang="en" href="https://einest-hq.github.io/en/funktionsweise/">
+  <link rel="alternate" hreflang="fr" href="https://einest-hq.github.io/fr/funktionsweise/">
+  <link rel="alternate" hreflang="x-default" href="https://einest-hq.github.io/funktionsweise/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="eiNest">
+  <meta property="og:title" content="Fonctionnement – eiNest">
+  <meta property="og:description" content="Expliqué en trois étapes – l'eiNest reconnaît chaque poule et enregistre chaque œuf, vous marquez les œufs lors du ramassage des œufs, et sur le PC vous voyez la performance de ponte de chaque poule.">
+  <meta property="og:url" content="https://einest-hq.github.io/fr/funktionsweise/">
+  <meta property="og:image" content="https://einest-hq.github.io/assets/images/link-vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="eiNest – compter les œufs en toute simplicité">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <meta name="theme-color" content="#2b2f66">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icon.png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script type="module" src="../../assets/js/main.js"></script>
+</head>
+<body data-page="/fr/funktionsweise/" data-title="Fonctionnement" data-lang="fr" data-template="page" data-build="b51b0bc 2026-12-12">
+  <a class="skip-link" href="#inhalt">Aller au contenu</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="../../fr/" aria-label="eiNest – vers la page d'accueil">
+        <img class="brand__logo" src="../../assets/images/logo.png" alt="eiNest – compter les œufs en toute simplicité" width="247" height="95">
+      </a>
+      <p class="site-header__tagline">Le système <em>é</em>lectron<em>i</em>que de <em>nid</em>s-pièges</p>
+    </div>
+    <nav class="nav" aria-label="Navigation principale">
+      <div class="nav__inner"><a class="nav__brand" href="../../fr/" tabindex="-1" aria-hidden="true"><img src="../../assets/images/logo.png" alt="" width="247" height="95"></a><button type="button" class="nav__toggle" popovertarget="nav-menu"><span class="nav__burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="visually-hidden">Menu: </span><span class="nav__current">Fonctionnement</span></button>
+        <div class="nav__menu" id="nav-menu" popover>
+          <button type="button" class="nav__dismiss" popovertarget="nav-menu" popovertargetaction="hide" tabindex="-1" aria-hidden="true"></button>
+          <div class="nav__panel"><ul class="nav__list"><li><a href="../../fr/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7M6 9v11h12V9M10 20v-5.5h4V20"/></svg>Accueil</a></li><li><a href="../../fr/funktionsweise/" aria-current="page"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.4v7.2l5.6-3.6z"/></svg>Fonctionnement</a><span class="nav-indicator" aria-hidden="true"></span></li><li><a href="../../fr/produkt/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-2.7 0-4.7 3.7-4.7 6.8 0 2.8 2 4.6 4.7 4.6s4.7-1.8 4.7-4.6c0-3.1-2-6.8-4.7-6.8z"/><path d="M3.5 12.5c.5 4.8 3.9 8 8.5 8s8-3.2 8.5-8"/></svg>Produit</a></li><li><a href="../../fr/software/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4M8 13v-2.5M12 13V7.5M16 13V9.5"/></svg><span class="nav__label">Logiciel d'analyse</span><span class="nav__short" aria-hidden="true">Logiciel</span></a></li><li><a href="../../fr/anleitungen/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-1.8-1.4-4.6-2-8-1.8v13.2c3.4-.2 6.2.4 8 1.8 1.8-1.4 4.6-2 8-1.8V4.7c-3.4-.2-6.2.4-8 1.8zM12 6.5v13.2"/></svg>Manuels</a></li><li><a href="../../fr/bruteikarton/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.3 12 4.3l8.5 4v8L12 20.3l-8.5-4zM3.5 8.3l8.5 4 8.5-4M12 12.3v8"/></svg>Cartons à œufs</a></li><li><a href="../../fr/kontakt/"><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.6 7.6 8.4 6 8.4-6"/></svg>Contact</a></li></ul><div class="nav__foot"><p class="nav__legal"><a href="../../fr/impressum/">Mentions légales</a><a href="../../fr/datenschutz/">Confidentialité</a></p><details class="nav__langs"><summary aria-label="Langue: Français (FR)"><span class="lang-switch__flag lang-switch__flag--fr" aria-hidden="true"></span>FR</summary><ul><li><a href="../../funktionsweise/?lang=de" hreflang="de" lang="de"><span class="lang-switch__flag lang-switch__flag--de" aria-hidden="true"></span>Deutsch</a></li><li><a href="../../en/funktionsweise/" hreflang="en" lang="en"><span class="lang-switch__flag lang-switch__flag--en" aria-hidden="true"></span>English</a></li><li><span aria-current="true" lang="fr"><span class="lang-switch__flag lang-switch__flag--fr" aria-hidden="true"></span>Français</span></li></ul></details></div></div>
+        </div><button type="button" class="lang-toggle" popovertarget="lang-menu" aria-label="Langue: Français (FR)">FR</button><ul class="lang-switch" id="lang-menu" popover aria-label="Langue"><li><a href="../../funktionsweise/?lang=de" hreflang="de" lang="de" title="Deutsch" data-lang-choice><span class="lang-switch__face" aria-hidden="true"><span class="lang-switch__code">DE</span><span class="lang-switch__flag lang-switch__flag--de"></span></span><span class="lang-switch__name">Deutsch</span></a></li><li><a href="../../en/funktionsweise/" hreflang="en" lang="en" title="English" data-lang-choice><span class="lang-switch__face" aria-hidden="true"><span class="lang-switch__code">EN</span><span class="lang-switch__flag lang-switch__flag--en"></span></span><span class="lang-switch__name">English</span></a></li><li><span aria-current="true" lang="fr" title="Français"><span class="lang-switch__face" aria-hidden="true"><span class="lang-switch__code">FR</span><span class="lang-switch__flag lang-switch__flag--fr"></span></span><span class="lang-switch__name">Français</span></span><span class="nav-indicator" aria-hidden="true"></span></li></ul></div>
+    </nav>
+  </header>
+  
+  <main id="inhalt" class="site-main site-main--page">
+<section class="block block--text" id="funktion-01" data-block="funktion-01"><div class="block__inner"><h1 id="so-funktioniert-das-einest">Comment fonctionne l'eiNest</h1>
+<p>L'eiNest enregistre automatiquement quelle poule a pondu un œuf et à quel moment. Vous ramassez les œufs comme
+d'habitude et voyez sur le PC la performance de ponte de chaque animal – en trois étapes :</p>
+<ol>
+<li><a href="#funktion-02">Chaque œuf est enregistré dans le nid</a></li>
+<li><a href="#funktion-07">Ramasser et marquer les œufs</a></li>
+<li><a href="#funktion-08">Analyser sur le PC</a></li>
+</ol>
+</div></section>
+<section class="block block--animation" id="funktion-02" data-block="funktion-02"><div class="block__inner"><div class="anim__intro"><h2 id="1-im-nest-wird-jedes-ei-erfasst">1. Chaque œuf est enregistré dans le nid</h2>
+<p>Un compartiment de ponte en coupe. Les points sur l'image expliquent les différentes pièces.</p>
+</div><div class="anim" data-anim="funktion"><div class="anim__stage art"><svg class="anim__svg" viewBox="0 0 820 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="anim-funktion-title">
+  <title id="anim-funktion-title">Vue schématique de l’eiNest : d’abord de face avec trois compartiments de ponte, puis un compartiment en coupe latérale : poule avec transpondeur sur la bague (agrandi dans la loupe), fourches de capture, plancher de nid basculant avec antenne RFID, contacteur d’œuf, plateau collecteur, boîtier de commande avec écran et carte SD, bloc d’alimentation, PC avec logiciel d’analyse</title>
+  <defs>
+    <pattern id="anim-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#d8b47c"/>
+      <path d="M0 4h12M0 10h12" stroke="#c99c5c" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="anim-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfaf3"/>
+      <stop offset="1" stop-color="#f3ead6"/>
+    </linearGradient>
+    <linearGradient id="anim-hole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2810"/>
+      <stop offset="1" stop-color="#6b4a22"/>
+    </linearGradient>
+    <linearGradient id="anim-lcd-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f82e6"/>
+      <stop offset="1" stop-color="#2a52ad"/>
+    </linearGradient>
+    <!-- Punktraster des LCD -->
+    <pattern id="anim-lcd-px" width="1.75" height="1.75" patternUnits="userSpaceOnUse">
+      <path d="M0 0.1H1.75M0.1 0V1.75" stroke="#1d3f8f" stroke-width="0.35" opacity="0.55"/>
+    </pattern>
+    <filter id="anim-soft" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1d2050" flood-opacity="0.22"/>
+    </filter>
+    <!-- Hand von der Seite (Schritt 7): Daumen und Zeigefinger greifen bei 0/0, die übrigen Finger eingerollt, das
+         Handgelenk bei 46/0. Den Ärmel zeichnet src/scripts/arm.ts in jedem Frame dazu. -->
+    <g id="anim-hand">
+      <g stroke-linejoin="round" stroke-linecap="round">
+<path d="M38 5.4C38.8 9.6 37.2 12.6 34.2 12.9C31.6 13.1 30 11.6 29.8 9.4Z" fill="#e3ab84" stroke="#b8835a" stroke-width="1.2"/>
+<path d="M32.4 5.6C33.2 10 31.4 13.6 28 13.9C25.2 14.1 23.6 12.4 23.4 10.2C23.2 8.2 23.8 6.4 24.8 5Z" fill="#e3ab84" stroke="#b8835a" stroke-width="1.2"/>
+<path d="M26 4.6C26.6 8.8 24.8 12.4 21.4 12.6C18.6 12.8 17 11 17.1 8.8C17.2 6.8 18 5.2 19.4 4Z" fill="#e3ab84" stroke="#b8835a" stroke-width="1.2"/>
+<path d="M25 -3.8C19 -4.6 12.4 -4 7 -2.4C3.6 -1.4 1 0 0.6 1.8C0.3 3.4 1.6 4.6 3.6 4.4C8.5 4 13.8 3.8 19 4.4C22 4.8 24.4 4 25.6 2Z" fill="#f1c7a3" stroke="#b8835a" stroke-width="1.2"/>
+<path d="M12.4 -3.3C13.2 -1.5 13.2 1.6 12.2 3.7M6.4 -2C7 -0.6 7 1.6 6.4 3.4" fill="none" stroke="#c99470" stroke-width="0.9"/>
+<path d="M48 -9.6C41 -10.8 34 -11.2 28 -9.4C23.2 -8 20 -5 19.4 -1.4C18.8 2.6 20.6 6 24.6 7.4C32 9.6 40.5 10 48 9.6Z" fill="#f1c7a3" stroke="#b8835a" stroke-width="1.2"/>
+<path d="M21.8 -5.2C21 -3.4 20.8 -1.2 21.2 0.8" fill="none" stroke="#c99470" stroke-width="0.8"/>
+<path d="M40 -8.6C34 -12.8 24.6 -14 16.6 -12.4C10.6 -11.2 5.6 -8.8 3 -6.2C1.6 -4.6 2.2 -2.6 4.2 -2.4C8.6 -2.2 13 -3.6 17.4 -4.8C23 -6.2 28.6 -5.6 33.6 -3.4C37 -2 39.6 -1.6 41.6 -2.4Z" fill="#f1c7a3"/>
+<path d="M37 -10.6C31.6 -13.4 23.8 -14 16.6 -12.4C10.6 -11.2 5.6 -8.8 3 -6.2C1.6 -4.6 2.2 -2.6 4.2 -2.4C8.6 -2.2 13 -3.6 17.4 -4.8C21.4 -5.8 25.4 -5.8 29 -4.8" fill="none" stroke="#b8835a" stroke-width="1.2"/>
+<path d="M4 -5.4C5.2 -7.2 7.4 -8 9.4 -7.8C10 -6.4 8.8 -4.8 6.8 -4.4C5.4 -4.1 4.3 -4.4 4 -5.4Z" fill="#fae4d2" stroke="#c99470" stroke-width="0.7"/>
+<path d="M27.6 -8.2C24 -9.6 19.8 -9.8 16.6 -9" fill="none" stroke="#c99470" stroke-width="0.9"/>
+<path d="M44 -7.2C40 -8 35.5 -8.2 31.5 -7.4" fill="none" stroke="#fae4d2" stroke-width="1.6" opacity="0.7"/>
+</g>
+    </g>
+    <!-- Die SD-Karte ist nur außerhalb der Steuerung und des PCs zu sehen: steckt sie, verschwindet ihr Ende im Schlitz -->
+    <clipPath id="anim-loupe-clip">
+      <circle cx="600" cy="290" r="112"/>
+    </clipPath>
+    <clipPath id="anim-sd-clip">
+      <path clip-rule="evenodd" d="M0 0H820V450H0Z M398 0H599V98H398Z M620 220H775V245H620Z"/>
+    </clipPath>
+  </defs>
+
+
+  <!-- Stall: Wand (ohne Striche) und Boden mit Einstreu -->
+  <rect width="820" height="450" fill="url(#anim-wall)"/>
+  <rect y="438" width="820" height="12" fill="#e6d4a4"/>
+  <path d="M14 440l10-5M40 442l12-4M78 439l9 4M120 441l12-5M170 440l10 3M640 441l11-5M690 439l10 4M735 442l12-4M780 440l9-5" stroke="#c9a24f" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Halterung der Steuerung auf dem Dach (die Steuerung selbst liegt weiter unten in .a-front) -->
+  <path d="M420 96v19M580 96v2" stroke="#6b6f80" stroke-width="5"/>
+
+  <!-- Steckernetzteil in der Steckdose am Pfosten; das Kabel läuft hinter dem Pfosten zur Steuerung. In Schritt 7 wird
+       es gezogen: Die SD-Karte darf nur stromlos entnommen werden. -->
+  <g class="a-plug">
+    <path class="a-plug__cable" d="M612 300C622 306 637 304 637 288" fill="none" stroke="#2f3346" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    <g class="a-plug__wart">
+      <path d="M610 268h16M610 279h16" stroke="#9a9fb2" stroke-width="3"/>
+      <rect x="624" y="260" width="26" height="28" rx="4" fill="#2f3346"/>
+      <rect x="629" y="266" width="12" height="3" rx="1.5" fill="#4b5065"/>
+    </g>
+  </g>
+
+  <!-- Nestkörper -->
+  <polygon points="190,142 640,88 640,102 190,156" fill="#a5743f" stroke="#7a5228" stroke-width="2"/>
+  <rect x="600" y="98" width="16" height="342" fill="url(#anim-wood)" stroke="#8a6235" stroke-width="2"/>
+  <rect x="616" y="261" width="8" height="26" rx="2" fill="#f3f4f7" stroke="#9a9fb2" stroke-width="1.5"/>
+  <rect x="206" y="150" width="16" height="52" fill="url(#anim-wood)" stroke="#8a6235" stroke-width="2"/>
+
+  <!-- Schublade mit Sammelteller -->
+  <g data-zoom="Tiroir">
+    <rect x="222" y="362" width="378" height="78" fill="#efdcb8" stroke="#8a6235" stroke-width="2"/>
+    <rect x="210" y="390" width="14" height="22" rx="3" fill="#7a5228"/>
+    <g transform="translate(485 405)">
+      <g transform="scale(1 0.26)">
+        <g class="a-plate" data-hl="5">
+          <circle r="74" fill="#f6f7fb" stroke="#2b2f66" stroke-width="5"/>
+          <g class="a-plate__rot" stroke="#2b2f66" stroke-width="4">
+            <path d="M0 0V74M0 0V-74M0 0H74M0 0H-74M0 0L52 52M0 0L-52 -52M0 0L52 -52M0 0L-52 52"/>
+            <path d="M0 74V54" stroke="#d6453d" stroke-width="10"/>
+          </g>
+          <circle r="10" fill="#2b2f66"/>
+        </g>
+      </g>
+    </g>
+    <!-- Punkt für die Details am rechten Tellerrand (in der Mitte landet das Ei) -->
+    <rect data-detail="sammelteller" x="545" y="400" width="10" height="10" fill="none"/>
+  </g>
+
+  <!-- Eikontaktschalter unter dem Ei-Loch (fest am Nest; der Nestboden kippt darüber) -->
+  <g class="a-switch" data-hl="4" data-detail="eikontakt">
+    <rect x="506" y="346" width="24" height="14" rx="2" fill="#4b5065"/>
+    <path class="a-switch__lever" d="M508 350 L482 356" stroke="#4b5065" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Kippbarer Nestboden mit Ei-Loch, Einstreu und der RFID-Antenne darin. Er kippt um eine Achse vor der Mitte
+       (360/322): Leer liegt die Vorderkante unten, die Fanggabeln schwingen über sie hinweg. Steht die Henne dahinter,
+       senkt ihr Gewicht den hinteren Teil, die Vorderkante hebt sich hinter die Enden der Fanggabeln und sperrt sie
+       nach innen. Gezeichnet ist der Boden mit Henne (gekippt, rotate(4 …)); leer dreht ihn die Animation um -4°. -->
+  <g class="a-antenna" data-hl="3">
+    <g transform="rotate(4 360 322)">
+      <rect x="262" y="334" width="190" height="16" rx="8" fill="none" stroke="#c0743a" stroke-width="3"/>
+      <rect x="270" y="338" width="174" height="8" rx="4" fill="none" stroke="#c0743a" stroke-width="2"/>
+      <rect data-detail="antenne" x="276" y="337" width="10" height="10" fill="none"/>
+    </g>
+  </g>
+  <g class="a-floor" data-hl="2 4">
+    <g transform="rotate(4 360 322)">
+      <polygon points="222,310 470,326 470,333 222,317" fill="url(#anim-wood)" stroke="#8a6235" stroke-width="2"/>
+      <polygon points="500,326 600,312 600,319 500,333" fill="url(#anim-wood)" stroke="#8a6235" stroke-width="2"/>
+      <path d="M232 309l11-4M250 311l9 2M268 312l12-3M300 314l8 3M330 316l12-4M352 317l9 3M420 321l11-3M440 322l8 3M520 322l11-4M552 318l9 3M576 316l10-3" stroke="#d9b25a" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Ei -->
+  <g class="a-egg">
+    <ellipse rx="11" ry="14" fill="#fff8ea" stroke="#9a8a6a" stroke-width="2"/>
+    <ellipse cx="-4" cy="-5" rx="3" ry="4.5" fill="#fff" opacity="0.8"/>
+  </g>
+
+  <!-- Fanggabeln (Pendelstäbe) mit Sperre -->
+  <g class="a-gabel" data-hl="2" data-detail="fanggabeln">
+    <circle cx="214" cy="203" r="4" fill="#4b5065"/>
+    <path d="M214 203V304" stroke="#4b5065" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g class="a-lock">
+    <circle cx="226" cy="296" r="6" fill="#d6453d" stroke="#fff" stroke-width="1.5"/>
+  </g>
+  <!-- Anflugstange -->
+  <circle cx="160" cy="322" r="7" fill="#a5743f" stroke="#7a5228" stroke-width="2"/>
+  <path d="M167 322H206" stroke="#7a5228" stroke-width="3"/>
+
+  <!-- Huhn mit Transponder: Beine, Körper und Kopf bewegen sich getrennt (Laufen, Hinsetzen, Picken, Legen).
+       .a-closeup zeigt es zu Beginn groß im Vordergrund (Transponder am Fußring); deshalb liegt es über Fanggabeln und
+       Anflugstange. Davor blendet .a-dim das Nest so lange ab. -->
+  <rect class="a-dim" data-cover=".a-closeup" width="820" height="450" fill="url(#anim-wall)"/>
+  <g class="a-closeup">
+  <g class="a-hen" data-hl="1">
+    <defs><clipPath id="henne-funktion-neck"><path d="M288.52 203.77L514.35 290.76L586.24 104.12L360.41 17.13Z"/></clipPath>
+<clipPath id="henne-funktion-body"><path d="M288.88 202.83L514.71 289.82L442.46 477.39L216.63 390.4Z"/></clipPath></defs><g class="a-hen__turn" style="transform-origin: 378px 300px">
+<ellipse class="a-hen__shadow" style="transform-origin: 380px 321px" cx="380" cy="321" rx="46" ry="4" fill="#1d2050" opacity="0.12"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g class="a-hen__leg a-hen__leg--back"><path d="M370 300V316.5" stroke="#1f1f24" stroke-width="5.5"/><g class="a-hen__foot" style="transform-origin: 370px 316.5px"><path d="M370 316.5l11 2M370 316.5l6 3M370 316.5l-8 1.5" stroke="#1f1f24" stroke-width="5.5"/></g><path d="M370 300V316.5" stroke="#e8ad0c" stroke-width="2.8"/><g class="a-hen__foot" style="transform-origin: 370px 316.5px"><path d="M370 316.5l11 2M370 316.5l6 3M370 316.5l-8 1.5" stroke="#e8ad0c" stroke-width="2.8"/></g></g>
+<g class="a-hen__leg a-hen__leg--front"><path d="M388 300V316.5" stroke="#1f1f24" stroke-width="5.5"/><g class="a-hen__foot" style="transform-origin: 388px 316.5px"><path d="M388 316.5l11 2M388 316.5l6 3M388 316.5l-8 1.5" stroke="#1f1f24" stroke-width="5.5"/></g><path d="M388 300V316.5" stroke="#ffc914" stroke-width="2.8"/><g class="a-hen__foot" style="transform-origin: 388px 316.5px"><path d="M388 316.5l11 2M388 316.5l6 3M388 316.5l-8 1.5" stroke="#ffc914" stroke-width="2.8"/></g>
+<rect x="384" y="308.5" width="8" height="5" rx="1.2" fill="#4472c4" stroke="#1d2050" stroke-width="0.8"/>
+<g class="a-hen__foot" style="transform-origin: 388px 313px"><g class="a-transponder"><rect x="391.5" y="309.5" width="2.6" height="3" fill="#1b1b1f" stroke="none"/><circle cx="397.5" cy="313" r="5.5" fill="#1b1b1f" stroke="#fff" stroke-width="1.2"/></g></g>
+<rect data-detail="transponder" x="405" y="309" width="9" height="9" fill="none" stroke="none"/>
+</g>
+</g>
+<g class="a-hen__body" style="transform-origin: 378px 300px">
+<g transform="translate(0 -6)">
+<g class="a-hen__sidetail" style="transform-origin: 378px 300px"><g class="a-hen__tail" style="transform-origin: 344px 258px"><g stroke="#1f1f24" stroke-linejoin="round" stroke-linecap="round"><path d="M362 256C360 244 356 232 351 223C348 217 342 216 340 221C338 214 331 211 327 216C323 211 315 213 315 220C311 218 306 223 309 229C313 240 321 253 332 264Z" fill="#fff" stroke-width="2.5"/><path d="M340 221C344 233 349 244 355 254M327 216C331 230 337 244 344 258M315 220C320 234 326 247 336 261" fill="none" stroke="#1f1f24" stroke-width="1.4"/></g></g></g>
+<g class="a-hen__front" style="transform-origin: 378px 314px"><path d="M378 234C397 234 410 254 410 280C410 291 408 298 405 302Q400 312 394 309Q386 316 378 312Q370 316 362 309Q356 312 351 302C348 298 346 291 346 280C346 254 359 234 378 234Z" fill="#fff"/><path d="M346.5 287C354 298 366 302 378 302C390 302 402 298 409.5 287C409 294 407.5 299 405 302Q400 312 394 309Q386 316 378 312Q370 316 362 309Q356 312 351 302C348.5 299 347 294 346.5 287Z" fill="#e9ecf3"/>
+<path d="M378 234C397 234 410 254 410 280C410 291 408 298 405 302Q400 312 394 309Q386 316 378 312Q370 316 362 309Q356 312 351 302C348 298 346 291 346 280C346 254 359 234 378 234Z" fill="none" stroke="#1f1f24" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M360 246C362 252 366 254 370 251C372 256 376 257 378 254C380 257 384 256 386 251C390 254 394 252 396 246M355 262C349 274 350 290 357 300M401 262C407 274 406 290 399 300" fill="none" stroke="#1f1f24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="a-hen__sidefill" style="transform-origin: 378px 300px">
+<g clip-path="url(#henne-funktion-body)"><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234Z" fill="#fff"/><path d="M333 290C338 302 352 310 372 312C394 313 416 306 430 292C438 282 440 272 440 266C436 286 420 300 396 304C372 307 348 302 333 290Z" fill="#e9ecf3"/><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234" fill="none" stroke="#1f1f24" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M419 276q3.5 3 7 0M427 288q3.5 3 7 0M413 291q3.5 3 7 0M360 260q3.5 3 7 0M372 258q3.5 3 7 0" fill="none" stroke="#a9afbf" stroke-width="1.3" stroke-linecap="round"/></g>
+<g class="a-hen__wing"><g stroke="#1f1f24" stroke-linejoin="round" stroke-linecap="round"><path d="M406 266C396 258 372 256 354 263C344 267 338 276 337 284L345 286C347 290 351 293 356 292L360 294C363 298 367 300 372 298L377 299C381 302 386 302 390 299C400 296 408 288 410 278C411 272 409 268 406 266Z" fill="#fff" stroke-width="2.2"/><path d="M404 273C392 267 370 267 352 275M356 292C356 285 359 280 364 277M372 298C372 291 375 286 380 283M390 299C390 293 392 289 396 286" fill="none" stroke="#1f1f24" stroke-width="1.3"/></g></g>
+<g class="a-hen__neck" style="transform-origin: 400.5px 246.9px"><g clip-path="url(#henne-funktion-neck)"><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234Z" fill="#fff"/><path d="M333 290C338 302 352 310 372 312C394 313 416 306 430 292C438 282 440 272 440 266C436 286 420 300 396 304C372 307 348 302 333 290Z" fill="#e9ecf3"/><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234" fill="none" stroke="#1f1f24" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M419 276q3.5 3 7 0M427 288q3.5 3 7 0M413 291q3.5 3 7 0M360 260q3.5 3 7 0M372 258q3.5 3 7 0" fill="none" stroke="#a9afbf" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M400 247C401 253 405 256 409 254C411 260 415 262 419 259C421 265 426 266 429 262C431 267 435 267 438 262" fill="none" stroke="#1f1f24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g clip-path="url(#henne-funktion-body)"><path d="M400 247C401 253 405 256 409 254C411 260 415 262 419 259C421 265 426 266 429 262C431 267 435 267 438 262" fill="none" stroke="#1f1f24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="a-hen__side" style="transform-origin: 378px 300px">
+<g clip-path="url(#henne-funktion-body)"><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234Z" fill="#fff"/><path d="M333 290C338 302 352 310 372 312C394 313 416 306 430 292C438 282 440 272 440 266C436 286 420 300 396 304C372 307 348 302 333 290Z" fill="#e9ecf3"/><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234" fill="none" stroke="#1f1f24" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M419 276q3.5 3 7 0M427 288q3.5 3 7 0M413 291q3.5 3 7 0M360 260q3.5 3 7 0M372 258q3.5 3 7 0" fill="none" stroke="#a9afbf" stroke-width="1.3" stroke-linecap="round"/></g>
+<g class="a-hen__wing"><g stroke="#1f1f24" stroke-linejoin="round" stroke-linecap="round"><path d="M406 266C396 258 372 256 354 263C344 267 338 276 337 284L345 286C347 290 351 293 356 292L360 294C363 298 367 300 372 298L377 299C381 302 386 302 390 299C400 296 408 288 410 278C411 272 409 268 406 266Z" fill="#fff" stroke-width="2.2"/><path d="M404 273C392 267 370 267 352 275M356 292C356 285 359 280 364 277M372 298C372 291 375 286 380 283M390 299C390 293 392 289 396 286" fill="none" stroke="#1f1f24" stroke-width="1.3"/></g></g>
+<g class="a-hen__neck" style="transform-origin: 400.5px 246.9px"><g clip-path="url(#henne-funktion-neck)"><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234Z" fill="#fff"/><path d="M333 290C338 302 352 310 372 312C394 313 416 306 430 292C438 282 440 272 440 266C436 286 420 300 396 304C372 307 348 302 333 290Z" fill="#e9ecf3"/><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234" fill="none" stroke="#1f1f24" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M419 276q3.5 3 7 0M427 288q3.5 3 7 0M413 291q3.5 3 7 0M360 260q3.5 3 7 0M372 258q3.5 3 7 0" fill="none" stroke="#a9afbf" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M400 247C401 253 405 256 409 254C411 260 415 262 419 259C421 265 426 266 429 262C431 267 435 267 438 262" fill="none" stroke="#1f1f24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g clip-path="url(#henne-funktion-body)"><path d="M400 247C401 253 405 256 409 254C411 260 415 262 419 259C421 265 426 266 429 262C431 267 435 267 438 262" fill="none" stroke="#1f1f24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="a-hen__head" style="transform-origin: 412px 246px">
+<clipPath id="henne-funktion-face"><path d="M411.5 225C410.5 212.5 418.5 205 429.5 205C440.5 205 447 213 446.5 223.5C446 233.5 438.5 240 429 240C419 240 412.2 234 411.5 225Z"/></clipPath>
+<g class="a-hen__hfront--comb" style="transform-origin: 429px 222.5px"><path d="M425.6 210C424.6 205 424.8 200 426.4 196.8C427.2 195.3 428.1 194.5 429 194.5C429.9 194.5 430.8 195.3 431.6 196.8C433.2 200 433.4 205 432.4 210Z" fill="#e8402f" stroke="#1f1f24" stroke-width="1.8" stroke-linejoin="round"/></g>
+<g class="a-hen__hside" style="transform-origin: 429px 222.5px"><path d="M416 212.5C411.5 207 413.5 200.5 419 201C418.5 195.5 425.5 193.5 428.5 198.5C430.5 193.5 438 194.5 438.2 200.5C442.5 200 445 205 441.5 209.5C433 207 424 208 416 212.5Z" fill="#e8402f" stroke="#1f1f24" stroke-width="1.8" stroke-linejoin="round"/></g>
+<path d="M411.5 225C410.5 212.5 418.5 205 429.5 205C440.5 205 447 213 446.5 223.5C446 233.5 438.5 240 429 240C419 240 412.2 234 411.5 225Z" fill="#fff"/>
+<g clip-path="url(#henne-funktion-face)">
+<g class="a-hen__spot--face2" style="transform-origin: 412.4px 222.5px"><g transform="matrix(-1 0 0 1 858 0)"><path d="M427 214C432 209.5 441 210.5 445.6 216.5L445.6 228C441.5 232.5 434.5 232.5 431 229C427 225.5 425 218.5 427 214Z" fill="#f5c2a9"/></g></g>
+<g class="a-hen__spot--cheek2" style="transform-origin: 431.5px 228.5px"><g transform="matrix(-1 0 0 1 858 0)"><ellipse cx="426.5" cy="228.5" rx="3.8" ry="2.4" fill="#ff8f8a" opacity="0.6"/></g></g>
+<g class="a-hen__spot--eye2" style="transform-origin: 423px 219px"><g transform="matrix(-1 0 0 1 858 0)"><g class="a-hen__eye" style="transform-origin: 435px 219px"><circle cx="435" cy="219" r="4.6" fill="#fff" stroke="#1f1f24" stroke-width="1.5"/><circle cx="436.2" cy="219.4" r="2.6" fill="#1f1f24"/><circle cx="437.2" cy="218.1" r="1" fill="#fff"/></g></g></g>
+<g class="a-hen__spot--face" style="transform-origin: 425.6px 222.5px"><path d="M427 214C432 209.5 441 210.5 445.6 216.5L445.6 228C441.5 232.5 434.5 232.5 431 229C427 225.5 425 218.5 427 214Z" fill="#f5c2a9"/></g>
+<g class="a-hen__spot--cheek" style="transform-origin: 426.5px 228.5px"><ellipse cx="426.5" cy="228.5" rx="3.8" ry="2.4" fill="#ff8f8a" opacity="0.6"/></g>
+<g class="a-hen__spot--eye" style="transform-origin: 435px 219px"><g class="a-hen__eye" style="transform-origin: 435px 219px"><circle cx="435" cy="219" r="4.6" fill="#fff" stroke="#1f1f24" stroke-width="1.5"/><circle cx="436.2" cy="219.4" r="2.6" fill="#1f1f24"/><circle cx="437.2" cy="218.1" r="1" fill="#fff"/></g></g>
+</g>
+<path d="M411.5 225C410.5 212.5 418.5 205 429.5 205C440.5 205 447 213 446.5 223.5C446 233.5 438.5 240 429 240C419 240 412.2 234 411.5 225Z" fill="none" stroke="#1f1f24" stroke-width="2.5"/>
+<g class="a-hen__hfront--wattle" style="transform-origin: 429px 222.5px"><path d="M429 229.5C425 230 423.2 235 424.6 238.8C425.8 241.8 428.4 241.6 429 238.6C429.6 241.6 432.2 241.8 433.4 238.8C434.8 235 433 230 429 229.5Z" fill="#e8402f" stroke="#1f1f24" stroke-width="1.6" stroke-linejoin="round"/></g>
+<g class="a-hen__hfront--beak" style="transform-origin: 429px 222.5px"><path d="M425.8 226.5Q429 234.5 432.2 226.5Z" fill="#e7ad2e" stroke="#1f1f24" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M423.8 223.2C427 221.6 431 221.6 434.2 223.2C433.4 226.6 431.4 229.6 429 231.2C426.6 229.6 424.6 226.6 423.8 223.2Z" fill="#f7c948" stroke="#1f1f24" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="427" cy="224" r="0.7" fill="#1f1f24"/><circle cx="431" cy="224" r="0.7" fill="#1f1f24"/></g>
+<g class="a-hen__hside" style="transform-origin: 429px 222.5px"><path d="M441 228.5C447.5 230.5 448.5 239.5 443.5 241.5C438.5 242.5 436.5 236.5 438.5 231Z" fill="#e8402f" stroke="#1f1f24" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M445 224.4C448.5 225 452 224.8 455 223.6C453 227 448.5 228.6 445.2 228Z" fill="#e7ad2e" stroke="#1f1f24" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M445 215.8C450.5 215.6 455 218.6 457 223.4C453.5 224.8 449 225 445 224.6Z" fill="#f7c948" stroke="#1f1f24" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="448.6" cy="218.4" r="0.7" fill="#1f1f24"/></g>
+</g>
+</g>
+</g>
+</g>
+    <g class="a-label a-label--hen" data-show="1">
+      <path d="M393 319 L346 357" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="282" y="372" font-size="13" font-weight="700">Transpondeur 001</text>
+      <text x="282" y="387" font-size="12">sur la bague</text>
+    </g>
+  </g>
+  </g>
+
+  <!-- Lupe (Eingangsszene): Fuß mit Fußring und Transponder groß, wie auf den Fotos auf der Seite „Produkt“. Sie sitzt
+       neben der groß gezeigten Henne; der Kegel führt zum Ring am gehobenen Fuß. -->
+  <g class="a-loupe">
+    <path d="M270.7 252.4L572.6 178.3L556.5 396.5L268.7 279Z" fill="#fff" fill-opacity="0.45"/>
+    <path d="M270.7 252.4L572.6 178.3M268.7 279L556.5 396.5" stroke="#2b2f66" stroke-width="1.3" stroke-opacity="0.7"/>
+    <circle cx="274" cy="266" r="14" fill="none" stroke="#2b2f66" stroke-width="1.8"/>
+    <circle cx="600" cy="290" r="115" fill="#fdf8ec"/>
+    <g clip-path="url(#anim-loupe-clip)">
+      <!-- fussring: Anfang – gleich in src/assets/images/fussring-transponder.svg (Bild im Detail „Transponder am
+           Fußring“), der Test tests/fussring.test.ts prüft das -->
+      <g transform="translate(600 290)">
+        <!-- Boden mit Einstreu -->
+        <rect x="-120" y="38" width="240" height="90" fill="#efe1bd"/>
+        <path d="M-96 70l16-5M-70 96l14 4M-30 108l16-6M60 104l15 5M88 84l14-6M-104 104l12 6" stroke="#d9b25a" stroke-width="3" stroke-linecap="round"/>
+        <!-- Zehen hinter dem Lauf: hintere Zehe und äußere Vorderzehe -->
+        <g stroke-linecap="round" fill="none">
+          <path d="M-6 48L-60 66M6 46L78 50" stroke="#b8860b" stroke-width="16"/>
+          <path d="M-6 48L-60 66M6 46L78 50" stroke="#f2c230" stroke-width="11.5"/>
+          <path d="M-60 66l-12 5M78 50l12 1" stroke="#5b4a2a" stroke-width="5"/>
+        </g>
+        <!-- Lauf mit Schuppen -->
+        <path d="M-21 -18A21 5.5 0 0 1 21 -18" fill="none" stroke="#2d4f8f" stroke-width="3"/>
+        <path d="M-14 -130C-16 -60-16 0-13 46H13C16 0 16 -60 14 -130Z" fill="#f2c230" stroke="#b8860b" stroke-width="2.5"/>
+        <path d="M-12 -84q12 5 24 0M-12 -66q12 5 24 0M-12 -48q12 5 24 0M-12 -30q12 5 24 0M-12 16q12 5 24 0M-12 32q12 5 24 0" fill="none" stroke="#d29e10" stroke-width="1.6"/>
+        <!-- Zehen vor dem Lauf: mittlere und innere Vorderzehe, mit Krallen -->
+        <g stroke-linecap="round" fill="none">
+          <path d="M2 50L96 70M0 54L58 98" stroke="#b8860b" stroke-width="17"/>
+          <path d="M2 50L96 70M0 54L58 98" stroke="#f2c230" stroke-width="12.5"/>
+          <path d="M30 51q2 6 0 11M60 58q2 6 0 11M22 64q5 4 2 10M40 78q5 4 2 10" stroke="#d29e10" stroke-width="1.6"/>
+          <path d="M96 70l13 4M58 98l9 9" stroke="#5b4a2a" stroke-width="5.5"/>
+        </g>
+        <!-- Fußring: Farbe und Zahl des Jahres (24 = 2024, blau) -->
+        <path d="M-21 -18A21 5.5 0 0 0 21 -18V10A21 5.5 0 0 1 -21 10Z" fill="#4472c4" stroke="#2d4f8f" stroke-width="2"/>
+        <path d="M-15 -11V5" stroke="#fff" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+        <text x="-1" y="3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">24</text>
+        <!-- Transponder: Scheibe am Kabelbinder -->
+        <rect x="14" y="-11" width="11" height="9" rx="1.5" fill="#1b1b1f"/>
+        <path d="M25 -8l10 -4" stroke="#1b1b1f" stroke-width="2.5" stroke-linecap="round"/>
+        <ellipse cx="50" cy="-4" rx="29" ry="35" fill="#1b1b1f" stroke="#3b3b44" stroke-width="3"/>
+        <path d="M30 -22a26 32 0 0 1 22 -14" fill="none" stroke="#5a5a66" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- Gefieder über dem Lauf -->
+        <path d="M-130 -96C-60 -78 -24 -70 0 -72S80 -80 130 -100V-130H-130Z" fill="#fff" stroke="#222" stroke-width="2.5"/>
+      </g>
+      <!-- fussring: Ende -->
+    </g>
+    <path d="M684 374L736 426" stroke="#2b2f66" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="600" cy="290" r="115" fill="none" stroke="#2b2f66" stroke-width="7"/>
+    <circle cx="600" cy="290" r="109" fill="none" stroke="#fff" stroke-opacity="0.6" stroke-width="2"/>
+    <g class="a-loupe__text" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" text-anchor="middle">
+      <text x="600" y="148" font-weight="700">Bague avec transpondeur</text>
+      <text x="600" y="164">Bague à la couleur et au chiffre de l’année</text>
+    </g>
+  </g>
+
+  <g class="a-waves" stroke="#c0743a" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M362 304q16-10 32 0"/>
+    <path d="M352 294q26-16 52 0"/>
+    <path d="M342 284q36-22 72 0"/>
+  </g>
+
+  <!-- PC mit Auswertesoftware: Kartenschlitz rechts am Gehäuse, Importbalken, Balken wachsen nach dem Import.
+       Verkleinert und nach links gerückt; die Drehpunkte im CSS gelten in den Koordinaten innerhalb der Gruppe. -->
+  <g transform="matrix(0.85 0 0 0.85 78 30)">
+  <g class="a-laptop" data-hl="7">
+    <rect x="660" y="140" width="140" height="88" rx="5" fill="#2b2f66" stroke="#1d2050" stroke-width="2"/>
+    <rect x="668" y="148" width="124" height="72" fill="#fff"/>
+    <g class="a-laptop__rows" fill="#7cb935">
+      <rect x="674" y="156" width="70" height="7"/>
+      <rect x="674" y="168" width="56" height="7"/>
+      <rect x="674" y="180" width="50" height="7"/>
+      <rect x="674" y="192" width="34" height="7"/>
+      <rect x="674" y="204" width="20" height="7"/>
+    </g>
+    <path class="a-laptop__line" d="M752 210l8-10 8 4 8-14 8 6" fill="none" stroke="#2f8ad8" stroke-width="2" pathLength="1"/>
+    <g class="a-laptop__import">
+      <rect x="690" y="176" width="80" height="16" rx="3" fill="#fff" stroke="#2b2f66" stroke-width="1.5"/>
+      <rect class="a-laptop__progress" x="693" y="179" width="74" height="10" rx="2" fill="#7cb935"/>
+    </g>
+    <path d="M648 228H816L820 232V238H640z" fill="#4b5065"/>
+    <rect x="640" y="238" width="180" height="5" rx="1.5" fill="#3a3f52"/>
+    <rect x="816" y="231" width="4" height="11" rx="1" fill="#1d2050"/>
+  </g>
+  </g>
+
+  <!-- Eingangsszene: das eiNest als 3D-Modell (src/scripts/nest3d.ts zeichnet es in jedem Frame in die Gruppen mit
+       data-part): erst von vorn mit drei Legeplätzen, dann dreht es sich zur Seite, bis die rechte Seitenwand genau auf
+       dem Schnitt liegt, und wird durchsichtig. Ohne JavaScript bleibt die Szene unsichtbar. Solange sie zu sehen ist,
+       verdeckt sie alle Hotspots (data-cover). -->
+  <g class="a-intro" data-cover=".a-intro">
+    <g class="a-intro__bg">
+      <rect width="820" height="450" fill="url(#anim-wall)"/>
+      <rect y="438" width="820" height="12" fill="#e6d4a4"/>
+      <path d="M14 440l10-5M40 442l12-4M78 439l9 4M120 441l12-5M170 440l10 3M640 441l11-5M690 439l10 4M735 442l12-4M780 440l9-5" stroke="#c9a24f" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g class="a-intro__nest">
+      <g data-part="shadow"/>
+      <g data-part="body"/>
+      <g class="a-intro__wall" data-part="wall"/>
+      <g data-part="drawer"/>
+      <g data-part="perch"/>
+      <g data-part="roof"/>
+      <g data-part="control"/>
+    </g>
+    <!-- Display auf der rechten Seite der Steuerung: dasselbe Bild wie im Schnitt, auf die Fläche gelegt -->
+    <g class="a-intro__display" style="display:none">
+      <rect x="398" y="2" width="204" height="94" rx="8" fill="#dfe2ea" stroke="#4b5065" stroke-width="2"/>
+      <rect x="406" y="9" width="154" height="60" rx="4" fill="#1d2050"/>
+      <rect x="410" y="13" width="146" height="52" rx="2" fill="url(#anim-lcd-glass)"/>
+      <text x="415" y="25" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="10.5" letter-spacing="0.4" fill="#eef4ff">06.12.26  07:42</text>
+      <rect x="410" y="13" width="146" height="52" rx="2" fill="url(#anim-lcd-px)"/>
+      <path d="M412 15h142" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5"/>
+      <g fill="#4b5065">
+        <rect x="410" y="75" width="26" height="14" rx="3"/><rect x="440" y="75" width="26" height="14" rx="3"/><rect x="470" y="75" width="26" height="14" rx="3"/>
+        <rect x="500" y="75" width="26" height="14" rx="3"/><rect x="530" y="75" width="26" height="14" rx="3"/>
+      </g>
+      <circle cx="578" cy="20" r="6" fill="#c3c7d3"/><circle class="a-led a-led--y" cx="578" cy="20" r="4" fill="#f2c230"/>
+      <circle cx="578" cy="36" r="6" fill="#c3c7d3"/><circle class="a-led a-led--r" cx="578" cy="36" r="4" fill="#d6453d"/>
+      <circle cx="578" cy="52" r="6" fill="#c3c7d3"/><circle class="a-led a-led--g" cx="578" cy="52" r="4" fill="#58b947"/>
+      <rect x="597" y="56" width="5" height="20" rx="1.5" fill="#2f3346"/>
+    </g>
+    <g class="a-intro__label a-intro__label--front">
+      <text x="24" y="40" font-weight="700">L’eiNest de face</text>
+      <text x="24" y="56">trois compartiments de ponte côte à côte</text>
+    </g>
+    <g class="a-intro__label a-intro__label--side">
+      <text x="24" y="40" font-weight="700">De côté</text>
+      <text x="24" y="56">en coupe : un compartiment de ponte</text>
+    </g>
+  </g>
+
+  <!-- Steuerung mit Display, LEDs und SD-Karte (auf dem Dach) samt Beschriftungen. In Schritt 3 und 5/6 kommt die
+       Gruppe vergrößert nach vorn, damit man das Display lesen kann (src/scripts/films.ts); deshalb liegt sie über
+       dem übrigen Bild. -->
+  <g class="a-front">
+    <g class="a-control" data-hl="3 5 6" data-zoom="Écran">
+      <rect class="a-control__box" x="398" y="2" width="204" height="94" rx="8" fill="#dfe2ea" stroke="#4b5065" stroke-width="2" filter="url(#anim-soft)"/>
+      <circle cx="405" cy="9" r="1.6" fill="#9a9fb2"/><circle cx="595" cy="9" r="1.6" fill="#9a9fb2"/>
+      <circle cx="405" cy="89" r="1.6" fill="#9a9fb2"/><circle cx="595" cy="89" r="1.6" fill="#9a9fb2"/>
+      <g class="a-lcd-unit">
+        <rect x="406" y="9" width="154" height="60" rx="4" fill="#1d2050"/>
+        <rect x="410" y="13" width="146" height="52" rx="2" fill="url(#anim-lcd-glass)"/>
+        <g class="a-lcd" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="10.5" letter-spacing="0.4" fill="#eef4ff">
+          <text x="415" y="25">06.12.26  07:42</text>
+          <text class="a-lcd-l2" x="415" y="37.5">N1a 001</text>
+          <text class="a-lcd-l3" x="415" y="50"></text>
+          <text class="a-lcd-l4" x="415" y="62.5">N1  001</text>
+        </g>
+        <rect x="410" y="13" width="146" height="52" rx="2" fill="url(#anim-lcd-px)"/>
+        <path d="M412 15h142" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5"/>
+        <!-- ohne Strom dunkel (Schritt 7) -->
+        <rect class="a-lcd-off" x="410" y="13" width="146" height="52" rx="2" fill="#0d1033"/>
+      </g>
+      <!-- 5 Tasten: Menu, ↑, ↓, ESC ←, OK → -->
+      <g font-family="system-ui, sans-serif" font-size="6.5" font-weight="700" fill="#fff" text-anchor="middle">
+        <rect x="410" y="75" width="26" height="14" rx="3" fill="#4b5065"/><text x="423" y="84.5">Menu</text>
+        <rect x="440" y="75" width="26" height="14" rx="3" fill="#4b5065"/><text x="453" y="85">↑</text>
+        <rect x="470" y="75" width="26" height="14" rx="3" fill="#4b5065"/><text x="483" y="85">↓</text>
+        <rect x="500" y="75" width="26" height="14" rx="3" fill="#4b5065"/><text x="513" y="84.5">ESC</text>
+        <rect x="530" y="75" width="26" height="14" rx="3" fill="#4b5065"/><text x="543" y="84.5">OK</text>
+      </g>
+      <circle cx="578" cy="20" r="6" fill="#c3c7d3"/><circle class="a-led a-led--y" cx="578" cy="20" r="4" fill="#f2c230"/>
+      <circle cx="578" cy="36" r="6" fill="#c3c7d3"/><circle class="a-led a-led--r" cx="578" cy="36" r="4" fill="#d6453d"/>
+      <circle cx="578" cy="52" r="6" fill="#c3c7d3"/><circle class="a-led a-led--g" cx="578" cy="52" r="4" fill="#58b947"/>
+      <rect x="597" y="56" width="5" height="20" rx="1.5" fill="#2f3346"/>
+      <rect data-detail="steuerung" x="415" y="99" width="10" height="10" fill="none"/>
+    </g>
+
+    <!-- SD-Karte im Schlitz der Steuerung, Kontakte nach innen (wandert in Schritt 7 in den PC) -->
+    <g clip-path="url(#anim-sd-clip)">
+      <g class="a-sd" data-hl="3 7">
+        <path d="M595 57.5H615V74.5H591V61.5Z" fill="#2b2f66" stroke="#fff" stroke-width="1.2"/>
+        <path d="M592.5 64h4M592.5 67.5h4M592.5 71h4" stroke="#f2c230" stroke-width="1.5"/>
+        <rect x="603" y="61" width="9" height="10" rx="1" fill="#3b4183"/>
+      </g>
+    </g>
+
+    <!-- Punkt für die Details neben der Karte (die Karte selbst wandert in Schritt 7) -->
+    <rect data-detail="sd-karte" x="607" y="81" width="10" height="10" fill="none"/>
+
+    <g class="a-labels" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1d2050">
+    <g class="a-label" data-show="3 6">
+      <path d="M604 30 L625 30" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="630" y="26" font-weight="700">Boîtier de commande</text>
+      <text x="630" y="42">avec écran</text>
+    </g>
+    <g class="a-label" data-show="3">
+      <path d="M616 68 L625 72" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="630" y="76" font-weight="700">Carte SD</text>
+    </g>
+    </g>
+  </g>
+
+  <!-- Hand (Schritt 7): zieht das Steckernetzteil, holt die SD-Karte und steckt sie in den PC. Die Spur verschiebt nur
+       den Griffpunkt; src/scripts/arm.ts dreht die Hand mit dem Unterarm und zeichnet den Arm von der Schulter rechts
+       außerhalb des Bildes. -->
+  <g class="a-hand">
+    <g class="a-hand__pose"><use href="#anim-hand"/></g>
+    <g class="a-arm"/>
+  </g>
+
+  <!-- Beschriftungen -->
+  <g class="a-labels" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1d2050">
+    <g class="a-label" data-show="2">
+      <path d="M210 230 L120 214" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="20" y="210" font-weight="700">Fourches de capture</text>
+      <text x="20" y="226">bloquées vers l’intérieur</text>
+    </g>
+    <g class="a-label" data-show="2">
+      <path d="M258 308 L160 266" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="20" y="262" font-weight="700">Plancher basculant</text>
+      <text x="20" y="278">le bord avant se relève</text>
+    </g>
+    <g class="a-label" data-show="3">
+      <path d="M262 342 L150 342" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="20" y="338" font-weight="700">Antenne RFID</text>
+      <text x="20" y="354">dans le plancher du nid</text>
+    </g>
+    <g class="a-label" data-show="4">
+      <path d="M530 353 L640 338" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="645" y="326" font-weight="700">Contacteur d’œuf</text>
+      <text x="645" y="342">sous l’ouverture à œufs</text>
+    </g>
+    <g class="a-label" data-show="5">
+      <path d="M560 408 L640 400" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="645" y="396" font-weight="700">Plateau collecteur</text>
+      <text x="645" y="412">avance d’un segment</text>
+    </g>
+    <g class="a-label" data-show="7">
+      <text x="698" y="140" font-weight="700" text-anchor="middle">Logiciel d’analyse</text>
+    </g>
+    <g class="a-label" data-show="7">
+      <text x="652" y="316" font-weight="700">Bloc d’alimentation</text>
+      <text x="652" y="332">débrancher d’abord</text>
+    </g>
+  </g>
+</svg>
+</div><div class="anim__text"><ol class="anim__steps"><li class="anim__step" data-step="1"><strong>Chaque poule porte un transpondeur</strong> avec son propre numéro de transpondeur sur sa bague.</li><li class="anim__step" data-step="2"><strong>Une seule poule à la fois dans le compartiment de ponte :</strong> le plancher de nid bascule, son bord avant se relève
+et bloque l'entrée par les fourches de capture.</li><li class="anim__step" data-step="3"><strong>L'antenne RFID reconnaît la poule.</strong> L'écran affiche son numéro de transpondeur.</li><li class="anim__step" data-step="4"><strong>L'œuf roule</strong> par l'ouverture à œufs, déclenche le contacteur d'œuf et arrive dans le plateau collecteur.</li><li class="anim__step" data-step="5"><strong>Le plateau collecteur tourne d'un segment.</strong> La ponte est enregistrée sur la carte SD.</li><li class="anim__step" data-step="6"><strong>L'écran affiche les numéros de transpondeur</strong> dans l'ordre des œufs dans le plateau collecteur.</li><li class="anim__step" data-step="7"><strong>Les données arrivent sur le PC</strong> – avec la carte SD : débrancher le bloc d’alimentation, retirer la carte et l’insérer dans le PC.</li></ol>
+</div></div><details class="more"><summary class="more__summary">En savoir plus</summary><div class="more__body"><ul class="more__toc"><li><a href="#funktion-02--transponder" data-detail-link="transponder">Transpondeur sur la bague</a></li><li><a href="#funktion-02--fanggabeln" data-detail-link="fanggabeln">Fourches de capture</a></li><li><a href="#funktion-02--antenne" data-detail-link="antenne">Antenne RFID dans le plancher du nid</a></li><li><a href="#funktion-02--eikontakt" data-detail-link="eikontakt">Contacteur d'œuf</a></li><li><a href="#funktion-02--sammelteller" data-detail-link="sammelteller">Plateau collecteur</a></li><li><a href="#funktion-02--steuerung" data-detail-link="steuerung">Boîtier de commande eiNest avec écran</a></li><li><a href="#funktion-02--sd-karte" data-detail-link="sd-karte">Carte SD</a></li></ul><section class="more__item" id="funktion-02--transponder" data-block="funktion-02/transponder" data-detail="transponder" data-at="svg"><h3 class="more__title">Transpondeur sur la bague</h3><p><span class="figure"><img src="../../assets/images/fussring-transponder.svg" alt="Patte de poule avec une bague bleue « 24 » et le disque transpondeur clipsé" loading="lazy" decoding="async"><figcaption>Bague à la couleur et au chiffre de l’année</figcaption></span></p>
+<p>Transpondeur RFID en disque (25 × 3,2 mm, 125 kHz) avec un numéro de transpondeur unique à trois chiffres (001 à
+999). Il est fixé sur la bague fermée avec un collier de serrage résistant aux UV. Le
+<a href="../../fr/anleitungen/einest/#7-transponderanbringung">mode d'emploi</a> montre comment.</p>
+</section><section class="more__item" id="funktion-02--fanggabeln" data-block="funktion-02/fanggabeln" data-detail="fanggabeln" data-at="svg"><h3 class="more__title">Fourches de capture</h3><p>Devant chaque compartiment de ponte se trouvent des fourches de capture – des tiges pendulaires avec goupille de
+blocage. Tant que le compartiment de ponte est vide, le bord avant du plancher de nid légèrement basculant est en bas.
+Lorsqu'une poule entre dans le compartiment de ponte, le plancher bascule : son bord avant monte et bloque l'entrée par
+les fourches de capture. Aucun autre animal ne peut entrer, et chaque visite au nid est attribuée sans ambiguïté à la
+poule. Vers l'extérieur, les fourches de capture restent toujours ouvertes.</p>
+</section><section class="more__item" id="funktion-02--antenne" data-block="funktion-02/antenne" data-detail="antenne" data-at="svg"><h3 class="more__title">Antenne RFID dans le plancher du nid</h3><p>Chaque plancher de nid contient une antenne RFID qui lit le transpondeur de la poule. Le boîtier de commande eiNest
+enregistre chaque visite au nid avec la date, l'heure, le numéro de nid et le numéro de transpondeur. Tant que la poule
+se trouve dans le compartiment de ponte, son numéro de transpondeur s'affiche sur la dernière ligne de l'écran.</p>
+</section><section class="more__item" id="funktion-02--eikontakt" data-block="funktion-02/eikontakt" data-detail="eikontakt" data-at="svg"><h3 class="more__title">Contacteur d'œuf</h3><p>Le plancher du nid est incliné de tous côtés vers le centre. L'œuf roule par l'ouverture à œufs et déclenche le
+contacteur d'œuf situé sous le plancher du nid. C'est ainsi que le boîtier de commande eiNest reconnaît la ponte – et
+la poule qui se trouve à ce moment dans le compartiment de ponte.</p>
+</section><section class="more__item" id="funktion-02--sammelteller" data-block="funktion-02/sammelteller" data-detail="sammelteller" data-at="svg"><h3 class="more__title">Plateau collecteur</h3><p>Le plateau collecteur segmenté est entraîné par un moteur électrique. Après chaque œuf, il tourne d'un segment, de
+sorte que chaque œuf repose dans son propre segment – dans l'ordre de ponte.</p>
+</section><section class="more__item" id="funktion-02--steuerung" data-block="funktion-02/steuerung" data-detail="steuerung" data-at="svg"><h3 class="more__title">Boîtier de commande eiNest avec écran</h3><p>Le boîtier de commande eiNest est logé dans un boîtier protégé contre la poussière et l'humidité (IP66), avec écran
+LCD, cinq touches de menu (<kbd>Menu</kbd>, <kbd>↑</kbd>, <kbd>↓</kbd>, <kbd>ESC ←</kbd>, <kbd>OK →</kbd>) et lecteur
+de carte SD. Jusqu'à six compartiments de ponte peuvent être raccordés à un boîtier de commande eiNest.</p>
+<p>Les voyants LED sur le couvercle du boîtier : le <strong>jaune</strong> clignote toutes les secondes tant que l'horloge interne
+fonctionne correctement, et reste allumé pendant la lecture d'un transpondeur ; le <strong>rouge</strong> s'allume lorsque la carte
+SD est reconnue et lors de l'enregistrement sur la carte SD ; le <strong>vert</strong> indique que l'alimentation est branchée.</p>
+</section><section class="more__item" id="funktion-02--sd-karte" data-block="funktion-02/sd-karte" data-detail="sd-karte" data-at="svg"><h3 class="more__title">Carte SD</h3><p>Chaque visite au nid et chaque ponte sont enregistrées en continu sur la carte SD avec la date, l'heure, le numéro de
+nid et le numéro de transpondeur.</p>
+<p><strong>Important :</strong> toutes les données sont enregistrées exclusivement sur la carte SD. Une carte SD eiNest doit donc
+toujours être insérée dans l'appareil – sinon les données de cette période sont définitivement perdues.</p>
+</section></div></details></div></section>
+<section class="block block--animation band" id="funktion-07" data-block="funktion-07"><div class="block__inner"><div class="anim__intro"><h2 id="2-eier-entnehmen-und-beschriften">2. Ramasser et marquer les œufs</h2>
+<p>Lors du ramassage des œufs, l'écran vous indique quel œuf provient de quelle poule.</p>
+</div><div class="anim" data-anim="ablesen"><div class="anim__stage art"><svg class="anim__svg" viewBox="0 0 820 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="anim-ablesen-title">
+  <title id="anim-ablesen-title">Vue schématique de dessus : tiroir sorti avec trois plateaux collecteurs, dans le premier plateau trois œufs dans l’ordre de ponte ; à côté, l’écran affichant « N1a 001 004 012 ». Les œufs sont marqués de ces numéros, puis le plateau collecteur est ramené en position de départ (repère rouge) et le tiroir est refermé.</title>
+  <defs>
+    <pattern id="ablesen-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#d8b47c"/>
+      <path d="M0 4h12M0 10h12" stroke="#c99c5c" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ablesen-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f82e6"/>
+      <stop offset="1" stop-color="#2a52ad"/>
+    </linearGradient>
+    <linearGradient id="ablesen-hole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2810"/>
+      <stop offset="1" stop-color="#6b4a22"/>
+    </linearGradient>
+    <pattern id="ablesen-px" width="2" height="2" patternUnits="userSpaceOnUse">
+      <path d="M0 0.1H2M0.1 0V2" stroke="#1d3f8f" stroke-width="0.4" opacity="0.55"/>
+    </pattern>
+    <filter id="ablesen-soft" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1d2050" flood-opacity="0.22"/>
+    </filter>
+    <!-- Die Schublade verschwindet beim Schließen unter dem Nest -->
+    <clipPath id="ablesen-clip">
+      <rect x="0" y="112" width="600" height="338"/>
+    </clipPath>
+    <g id="ablesen-plate">
+      <circle r="64" fill="#f6f7fb" stroke="#2b2f66" stroke-width="3"/>
+      <path d="M0 0V-64M0 0V64M0 0H64M0 0H-64M0 0L45.3 45.3M0 0L-45.3 -45.3M0 0L45.3 -45.3M0 0L-45.3 45.3" stroke="#2b2f66" stroke-width="2"/>
+      <path d="M0 -64V-50" stroke="#d6453d" stroke-width="7"/>
+      <circle r="8" fill="#2b2f66"/>
+    </g>
+    <!-- Hand von oben (Arm kommt von unten), greift mit den Fingern über eine Kante bei y = 0; Handgelenk bei 0/24. Den
+         Ärmel zeichnet src/scripts/arm.ts in jedem Frame dazu. -->
+    <g id="ablesen-hand">
+      <g stroke="#b8835a" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-12.5 17C-17.5 15 -20.5 10 -20.8 5.5C-21 2.6 -18.6 1.8 -17 3.4C-15.6 5 -14.4 8 -12.5 10Z" fill="#e3ab84" stroke-width="1.2"/>
+<path d="M-12.5 27C-14.5 19 -15.5 10 -14.8 3C-14.6 -1 -14.4 -5 -13.4 -7.6C-12.4 -9.6 -9 -9.8 -8 -7.8L-7.4 -6.6C-7.2 -9.8 -6 -11.6 -3.6 -11.6C-1.4 -11.6 -0.6 -9.6 -0.5 -7.6C-0.2 -9.6 1.2 -10.8 3.2 -10.8C5.4 -10.8 6.2 -9 6.2 -6.8C6.6 -8 8 -8.6 9.4 -8.4C11.2 -8 11.8 -6.6 11.8 -4.6C12.6 -1 13.4 4 13.6 9C13.8 15 13.4 21 12 27Z" fill="#f1c7a3" stroke-width="1.3"/>
+</g>
+<path d="M-7.4 -6.6C-7.6 -3 -7.4 -0.5 -7 1.5M-0.5 -7.6C-0.6 -4 -0.5 -1 -0.2 1.5M6.2 -6.8C6.2 -3.5 6.4 -1 6.8 1.5" fill="none" stroke="#c99470" stroke-width="0.9" stroke-linecap="round"/>
+<path d="M-12.5 4.5q2.4 1.8 4.8 0M-5.8 3.8q2.6 1.8 5.2 0M0.9 4q2.4 1.8 4.8 0M7.4 4.8q2 1.5 4 0" fill="none" stroke="#c99470" stroke-width="1" stroke-linecap="round"/>
+<path d="M-8.5 9C-9 14 -9.5 18 -10 22M-2.5 9C-2.6 14 -2.8 18 -3 22M3.5 9C3.6 14 3.8 18 4 22" fill="none" stroke="#e3ab84" stroke-width="1" stroke-linecap="round"/>
+<g fill="#fae4d2">
+<ellipse cx="-10.7" cy="-7.2" rx="1.7" ry="1.4"/>
+<ellipse cx="-3.6" cy="-9.2" rx="1.8" ry="1.4"/>
+<ellipse cx="3.1" cy="-8.5" rx="1.8" ry="1.4"/>
+<ellipse cx="9.4" cy="-6.3" rx="1.5" ry="1.2"/>
+</g>
+    </g>
+  </defs>
+
+  <rect width="820" height="450" fill="#fbf8f1"/>
+
+  <!-- Sicherungsketten (sichtbar, wenn die Schublade herausgezogen ist) -->
+  <g class="r-chain" fill="none" stroke="#6b6f80" stroke-width="2.5">
+    <ellipse cx="30" cy="120" rx="3.5" ry="6"/><ellipse cx="30" cy="131" rx="3.5" ry="6" data-detail="sicherungskette" data-detail-steps="1 2 3 4"/><ellipse cx="30" cy="142" rx="3.5" ry="6"/><path d="M30 148v6h10"/>
+    <ellipse cx="570" cy="120" rx="3.5" ry="6"/><ellipse cx="570" cy="131" rx="3.5" ry="6"/><ellipse cx="570" cy="142" rx="3.5" ry="6"/><path d="M570 148v6h-10"/>
+  </g>
+
+  <!-- Schublade mit drei Sammeltellern (von oben) -->
+  <g clip-path="url(#ablesen-clip)">
+    <g class="r-drawer">
+      <rect x="40" y="112" width="520" height="252" rx="4" fill="#efdcb8" stroke="#8a6235" stroke-width="2"/>
+      <!-- Startmarken (rotes Klebeband) auf der Schublade -->
+      <g class="r-marks" fill="#d6453d">
+        <rect x="146" y="164" width="8" height="10" data-detail="startmarke" data-detail-steps="1 2 3 4"/>
+        <rect x="296" y="164" width="8" height="10"/>
+        <rect x="446" y="164" width="8" height="10"/>
+      </g>
+      <g data-zoom="Plateau collecteur">
+        <g transform="translate(150 240)"><g class="r-rot1"><use href="#ablesen-plate"/></g></g>
+        <!-- Eier in Lege-Reihenfolge, jedes mitten in einem Fach (nicht auf den Strichen): das erste Ei liegt am weitesten
+             von der Startposition entfernt; der Ring leuchtet beim Ablesen der passenden Nummer auf -->
+        <g class="r-egg r-egg1">
+          <ellipse class="r-halo r-halo1" cx="187.9" cy="255.7" rx="15.5" ry="18.5" transform="rotate(-67.5 187.9 255.7)" fill="#f2c230" fill-opacity="0.3" stroke="#e0a800" stroke-width="2"/>
+          <ellipse cx="187.9" cy="255.7" rx="10.5" ry="13.5" transform="rotate(-67.5 187.9 255.7)" fill="#fff8ea" stroke="#9a8a6a" stroke-width="2"/>
+          <text class="r-num r-num1" x="187.9" y="258.7" font-family="'Segoe Print', 'Comic Sans MS', cursive" font-size="8.5" fill="#3a3a3a" text-anchor="middle">001</text>
+        </g>
+        <g class="r-egg r-egg2">
+          <ellipse class="r-halo r-halo2" cx="187.9" cy="224.3" rx="15.5" ry="18.5" transform="rotate(-112.5 187.9 224.3)" fill="#f2c230" fill-opacity="0.3" stroke="#e0a800" stroke-width="2"/>
+          <ellipse cx="187.9" cy="224.3" rx="10.5" ry="13.5" transform="rotate(-112.5 187.9 224.3)" fill="#fff8ea" stroke="#9a8a6a" stroke-width="2"/>
+          <text class="r-num r-num2" x="187.9" y="227.3" font-family="'Segoe Print', 'Comic Sans MS', cursive" font-size="8.5" fill="#3a3a3a" text-anchor="middle">004</text>
+        </g>
+        <g class="r-egg r-egg3">
+          <ellipse class="r-halo r-halo3" cx="165.7" cy="202.1" rx="15.5" ry="18.5" transform="rotate(-157.5 165.7 202.1)" fill="#f2c230" fill-opacity="0.3" stroke="#e0a800" stroke-width="2"/>
+          <ellipse cx="165.7" cy="202.1" rx="10.5" ry="13.5" transform="rotate(-157.5 165.7 202.1)" fill="#fff8ea" stroke="#9a8a6a" stroke-width="2"/>
+          <text class="r-num r-num3" x="165.7" y="205.1" font-family="'Segoe Print', 'Comic Sans MS', cursive" font-size="8.5" fill="#3a3a3a" text-anchor="middle">012</text>
+        </g>
+      </g>
+      <g transform="translate(300 240)"><use href="#ablesen-plate"/></g>
+      <g transform="translate(450 240)"><use href="#ablesen-plate"/></g>
+      <!-- Hand am Tellerrand bei der roten Markierung: dreht Teller 1 zurück auf die Startposition (Schritt 5) -->
+      <g transform="translate(150 240)">
+        <g class="r-hand r-hand--turn">
+          <g class="r-hand__keep">
+            <g transform="translate(0 -64) scale(0.8)">
+              <g class="r-pose r-pose--turn"><use href="#ablesen-hand"/></g>
+              <g class="r-arm r-arm--turn"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#5a3d1c" text-anchor="middle">
+        <text x="150" y="326">Compartiment 1</text>
+        <text x="300" y="326">Compartiment 2</text>
+        <text x="450" y="326">Compartiment 3</text>
+      </g>
+      <!-- Reihenfolge der Eier -->
+      <g class="a-label" data-show="2" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">
+        <g class="r-order1"><circle cx="223.9" cy="270.6" r="9" fill="#7cb935"/><text x="223.9" y="274.6">1</text></g>
+        <g class="r-order2"><circle cx="223.9" cy="209.4" r="9" fill="#7cb935"/><text x="223.9" y="213.4">2</text></g>
+        <g class="r-order3"><circle cx="180.6" cy="166.1" r="9" fill="#7cb935"/><text x="180.6" y="170.1">3</text></g>
+      </g>
+      <!-- Teller zurück auf die Startmarke drehen (Schritt 5) -->
+      <g class="a-label" data-show="5">
+        <path d="M200 286a64 64 0 0 0 0 -92" fill="none" stroke="#2b2f66" stroke-width="2.5"/>
+        <path d="M200 194l-4 10 9 -2z" fill="#2b2f66"/>
+      </g>
+      <!-- Front der Schublade mit Griff -->
+      <rect x="34" y="356" width="532" height="24" rx="4" fill="url(#ablesen-wood)" stroke="#8a6235" stroke-width="2"/>
+      <rect x="270" y="380" width="60" height="7" rx="3.5" fill="#7a5228"/>
+      <!-- Hand am Griff: zieht heraus (Schritt 1) und schiebt zu (Schritt 5) -->
+      <g class="r-hand r-hand--pull">
+        <g transform="translate(300 387)">
+          <g class="r-pose r-pose--pull"><use href="#ablesen-hand"/></g>
+          <g class="r-arm r-arm--pull"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Nest von oben: das Dach bis zu seiner Vorderkante (reicht über den oberen Rand hinaus) -->
+  <rect x="24" y="-10" width="552" height="122" rx="6" fill="url(#ablesen-wood)" stroke="#8a6235" stroke-width="2" filter="url(#ablesen-soft)"/>
+  <text x="300" y="58" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#5a3d1c" text-anchor="middle">eiNest</text>
+  <text x="300" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#5a3d1c" text-anchor="middle">Vue de dessus</text>
+
+  <!-- Bleistift in der Hand (Schritt 4): Spitze bei 0/0, Hand von der Daumenseite. Zeichnung mit senkrechtem Stift, um
+       35° gedreht; die Szene dreht sie mit dem Unterarm (src/scripts/arm.ts) und zeichnet den Ärmel. -->
+  <g class="r-pencil">
+    <g class="r-pose r-pose--pencil">
+      <g transform="rotate(35)">
+<path d="M38.6 -12.4C39.4 -8.4 37.6 -5.4 34.8 -5.2C32.4 -5 31 -6.6 31 -8.8Z" fill="#e3ab84" stroke="#b8835a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M32.6 -10.4C33.4 -5.8 31.2 -2.4 27.8 -2.2C24.9 -2 23.3 -3.9 23.4 -6.4C23.5 -8.5 24.4 -10.1 25.8 -11.2Z" fill="#e3ab84" stroke="#b8835a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 -15.2C18 -16.6 11.2 -16.8 7 -15.6C4.2 -14.8 3.4 -12.6 4.6 -11C5.8 -9.5 8.4 -9.3 10.8 -9.8C15.2 -10.6 19.8 -10.4 24 -9.4Z" fill="#e3ab84" stroke="#b8835a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44 -34.5C38 -37.8 31.6 -41 26 -42.6C20.8 -44 16.2 -41.6 14.6 -37.4C13 -33.2 13.6 -27.2 15.6 -22.2C17.2 -18.2 19 -14 22 -11.4C26 -8.2 32 -7.8 37.4 -9.2C40.6 -10.2 42.8 -11.8 44 -13.8Z" fill="#f1c7a3" stroke="#b8835a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 0L-5 -13H5Z" fill="#e9c99a"/><path d="M0 0L-1.8 -4.7H1.8Z" fill="#333"/><rect x="-5" y="-62" width="10" height="49" fill="#f2c230" stroke="#c99a10" stroke-width="1"/><path d="M-1.7 -60V-15" stroke="#e0ad18" stroke-width="1"/><rect x="-5" y="-68" width="10" height="6" fill="#b5b8c4"/><rect x="-5" y="-77" width="10" height="9" rx="2" fill="#e88a8a"/>
+<path d="M24 -43.6C18 -43.8 11.6 -42 7.2 -37.8C3.4 -34.2 0.2 -29.6 -2.4 -25.2C-4 -22.4 -3.4 -19.6 -1 -18.8C1.2 -18.1 3.4 -19.2 4.8 -21.4C7.4 -25.6 10.6 -29.8 14.4 -32.8C17.6 -35.4 21.6 -36.8 25.6 -36.4Z" fill="#f1c7a3"/>
+<path d="M21.2 -44.8C16 -43.8 11 -41.2 7.2 -37.8C3.4 -34.2 0.2 -29.6 -2.4 -25.2C-4 -22.4 -3.4 -19.6 -1 -18.8C1.2 -18.1 3.4 -19.2 4.8 -21.4C7.4 -25.6 10.6 -29.8 14.4 -32.8C16.6 -34.6 19.2 -35.8 21.8 -36.3" fill="none" stroke="#b8835a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M11.8 -39.6C12.8 -37.6 13.6 -35.4 13.6 -33.4M4.2 -30.4C5.6 -29 6.6 -27.2 7 -25.4" fill="none" stroke="#c99470" stroke-width="0.9" stroke-linecap="round"/>
+<path d="M-2.6 -22.8C-2.4 -24.8 -1 -26.2 0.8 -26.6C1.8 -25.4 1.4 -23.6 0 -22.6C-0.9 -22 -2 -22 -2.6 -22.8Z" fill="#fae4d2" stroke="#c99470" stroke-width="0.6"/>
+<path d="M37 -28C30.6 -30 22.4 -29.4 15.8 -26.8C11.2 -25.2 7.6 -23 5.4 -20.4C4 -18.8 4.6 -16.2 6.8 -15.6C9.8 -14.8 13.4 -16.4 16.8 -17.8C21.8 -19.8 27.8 -20 33.4 -18.2C36 -17.4 38.4 -17.6 40 -19Z" fill="#f1c7a3"/>
+<path d="M32 -29C26.6 -29.8 20.6 -29 15.8 -26.8C11.2 -25.2 7.6 -23 5.4 -20.4C4 -18.8 4.6 -16.2 6.8 -15.6C9.8 -14.8 13.4 -16.4 16.8 -17.8C20.4 -19.2 24.4 -19.8 28.4 -19.4" fill="none" stroke="#b8835a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M6.2 -20C7.6 -21.8 10 -22.4 11.8 -22C12 -20.6 10.6 -19.2 8.6 -19C7.4 -18.9 6.4 -19.2 6.2 -20Z" fill="#fae4d2" stroke="#c99470" stroke-width="0.6"/>
+<path d="M27.4 -26.4C24 -27.2 20.4 -26.8 17.6 -25.6" fill="none" stroke="#c99470" stroke-width="0.9" stroke-linecap="round"/>
+<path d="M39 -32C35 -34.6 30.6 -36.8 26.8 -37.8" fill="none" stroke="#fae4d2" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+</g>
+    </g>
+    <g class="r-arm r-arm--pencil"/>
+  </g>
+
+  <!-- Display der Steuerung -->
+  <g class="r-display" data-zoom="Écran" data-hl="3 4">
+    <rect x="600" y="16" width="204" height="152" rx="10" fill="#dfe2ea" stroke="#4b5065" stroke-width="2" filter="url(#ablesen-soft)"/>
+    <rect x="610" y="26" width="184" height="94" rx="5" fill="#1d2050"/>
+    <rect x="616" y="32" width="172" height="82" rx="2" fill="url(#ablesen-glass)"/>
+    <rect class="a-label" data-show="3" x="618" y="56" width="138" height="19" rx="3" fill="#f2c230" fill-opacity="0.28" stroke="#f2c230" stroke-width="1.5"/>
+    <rect class="r-cursor" x="655" y="56" width="32" height="19" rx="3" fill="#f2c230" fill-opacity="0.35" stroke="#f2c230" stroke-width="2"/>
+    <g font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="13.5" fill="#eef4ff">
+      <text x="622" y="51">06.12.26  16:30</text>
+      <g class="r-line2">
+        <text x="622" y="70">N1a</text>
+        <text x="658" y="70">001</text>
+        <text x="692" y="70">004</text>
+        <text x="726" y="70">012</text>
+      </g>
+    </g>
+    <rect x="616" y="32" width="172" height="82" rx="2" fill="url(#ablesen-px)"/>
+    <rect data-detail="display-seiten" x="788" y="118" width="10" height="10" fill="none"/>
+    <g font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#fff" text-anchor="middle">
+      <rect x="612" y="132" width="32" height="18" rx="4" fill="#4b5065"/><text x="628" y="144">Menu</text>
+      <rect x="650" y="132" width="32" height="18" rx="4" fill="#4b5065"/><text x="666" y="145">↑</text>
+      <rect x="688" y="132" width="32" height="18" rx="4" fill="#4b5065"/><text x="704" y="145">↓</text>
+      <rect x="726" y="132" width="32" height="18" rx="4" fill="#4b5065"/><text x="742" y="144">ESC</text>
+      <rect x="764" y="132" width="32" height="18" rx="4" fill="#4b5065"/><text x="780" y="144">OK</text>
+    </g>
+  </g>
+
+  <!-- Eingangsszene: das eiNest als 3D-Modell (src/scripts/nest3d.ts zeichnet es in jedem Frame in die Gruppen mit
+       data-part), erst von vorn; die Schublade wird herausgezogen und die Kamera fährt dabei nach oben, bis das Bild
+       genau auf der Ansicht von oben liegt; dann wird es ausgeblendet. Am Ende des Films fährt sie zurück nach vorn.
+       Ohne JavaScript unsichtbar; solange sie zu sehen ist, verdeckt sie alle Hotspots (data-cover). -->
+  <g class="r-intro" data-cover=".r-intro">
+    <rect width="820" height="450" fill="#fbf8f1"/>
+    <!-- Boden mit dem Schatten des Nests (von oben nicht mehr zu sehen) -->
+    <g class="r-intro__floor">
+      <rect y="438" width="820" height="12" fill="#ece0c2"/>
+      <g data-part="shadow"/>
+    </g>
+    <g class="r-intro__nest">
+      <g data-part="body"/>
+      <g data-part="wall"/>
+      <g data-part="drawer"/>
+      <g class="r-intro__perch" data-part="perch"/>
+      <g data-part="roof"/>
+      <g data-part="control"/>
+    </g>
+    <!-- Hand am Griff der Schublade (folgt ihm, src/scripts/nest3d.ts) -->
+    <g class="r-intro__hand">
+      <g class="r-intro__grip">
+        <g class="r-pose r-pose--intro"><use href="#ablesen-hand"/></g>
+        <g class="r-arm r-arm--intro"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Beschriftungen -->
+  <g class="a-labels" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1d2050">
+    <g class="a-label" data-show="1">
+      <g class="r-label1">
+        <path d="M300 404V392M294 398l6 -8 6 8" stroke="#2b2f66" stroke-width="1.5" fill="none"/>
+        <text x="40" y="425" font-weight="700">Sortir le tiroir</text>
+        <text x="40" y="441">jusqu’à la butée des chaînettes de sécurité</text>
+      </g>
+    </g>
+    <g class="a-label" data-show="2">
+      <path d="M155 167L212 128" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="216" y="132" font-weight="700">Repère rouge</text>
+      <text x="216" y="148">le 1er œuf en est le plus éloigné</text>
+    </g>
+    <g class="a-label" data-show="3">
+      <path d="M630 76V196" stroke="#2b2f66" stroke-width="1.5"/>
+      <text x="612" y="214" font-weight="700">N1a = compartiment 1</text>
+      <text x="612" y="230">Numéros dans le même</text>
+      <text x="612" y="246">ordre que les œufs</text>
+    </g>
+    <g class="a-label" data-show="4">
+      <text x="612" y="214" font-weight="700">Marquer au crayon</text>
+      <text x="612" y="230">001 → 1. Ei, 004 → 2. Ei,</text>
+      <text x="612" y="246">012 → 3. Ei</text>
+    </g>
+    <g class="a-label" data-show="5">
+      <g class="r-label5">
+        <text x="330" y="425" font-weight="700">Ramener le plateau en position de départ,</text>
+        <text x="330" y="441">refermer le tiroir</text>
+      </g>
+    </g>
+  </g>
+</svg>
+</div><div class="anim__text"><ol class="anim__steps"><li class="anim__step" data-step="1"><strong>Tirer le tiroir</strong> – jusqu'à la butée des chaînettes de sécurité.</li><li class="anim__step" data-step="2"><strong>Les œufs sont rangés dans l'ordre</strong> dans le plateau collecteur, à partir du repère rouge.</li><li class="anim__step" data-step="3"><strong>Lire les numéros de transpondeur :</strong> pour le compartiment de ponte 1 (<code class="nowrap">N1a</code>), l'écran affiche les numéros de
+transpondeur dans le même ordre.</li><li class="anim__step" data-step="4"><strong>Marquer les œufs</strong> – au crayon, numéro par numéro.</li><li class="anim__step" data-step="5"><strong>Tourner le plateau collecteur sur la position de départ</strong> et fermer complètement le tiroir.</li></ol>
+</div></div><details class="more"><summary class="more__summary">En savoir plus</summary><div class="more__body"><ul class="more__toc"><li><a href="#funktion-07--startmarke" data-detail-link="startmarke">Repère rouge</a></li><li><a href="#funktion-07--display-seiten" data-detail-link="display-seiten">N1a, N1b, N2a …</a></li><li><a href="#funktion-07--loeschen" data-detail-link="loeschen">Effacer l'écran</a></li><li><a href="#funktion-07--sicherungskette" data-detail-link="sicherungskette">Chaînettes de sécurité</a></li></ul><section class="more__item" id="funktion-07--startmarke" data-block="funktion-07/startmarke" data-detail="startmarke" data-at="svg"><h3 class="more__title">Repère rouge</h3><p>Après le ramassage des œufs, le plateau collecteur est tourné à la main sur la position de départ. Les repères (ruban
+adhésif rouge) sur le plateau et sur le tiroir doivent alors être exactement l'un au-dessus de l'autre, afin que les
+œufs arrivent ensuite dans leur segment – et non sur les séparations entre les segments ou dans le segment voisin.</p>
+</section><section class="more__item" id="funktion-07--display-seiten" data-block="funktion-07/display-seiten" data-detail="display-seiten" data-at="svg"><h3 class="more__title">N1a, N1b, N2a …</h3><p>Au début figure le numéro de l'emplacement de nid (<code class="nowrap">N1</code> = compartiment de ponte 1). Les numéros de transpondeur
+remplissent la deuxième et la troisième ligne de l'écran. Lorsque les deux sont pleines, l'affichage passe de <code class="nowrap">N1a</code> à
+<code class="nowrap">N1b</code>. L'affichage passe automatiquement d'un compartiment de ponte à l'autre ; avec <kbd>↑</kbd> et <kbd>↓</kbd>,
+vous naviguez manuellement.</p>
+</section><section class="more__item" id="funktion-07--loeschen" data-block="funktion-07/loeschen" data-detail="loeschen"><h3 class="more__title">Effacer l'écran</h3><p>Chaque nuit à 3 h 00, les affichages de la veille sont automatiquement effacés de l'écran – toutes les données restent
+sur la carte SD. Si vous ramassez les œufs dans la journée alors que d'autres pontes sont encore attendues, ou si
+« Nachts löschen » (effacer la nuit) est désactivé, effacez l'écran après le ramassage des œufs avec le point de menu
+« Ei-Anzeige löschen » (effacer l'affichage des œufs). Détails dans le
+<a href="../../fr/anleitungen/einest/#ei-anzeige-loeschen">mode d'emploi</a>.</p>
+</section><section class="more__item" id="funktion-07--sicherungskette" data-block="funktion-07/sicherungskette" data-detail="sicherungskette" data-at="svg"><h3 class="more__title">Chaînettes de sécurité</h3><p>Le tiroir ne peut être tiré que jusqu'à la butée des chaînettes de sécurité. Ainsi, les plateaux collecteurs restent
+bien en place dans le tiroir, et les œufs se retirent facilement.</p>
+</section></div></details></div></section>
+<section class="block block--figure" id="funktion-08" data-block="funktion-08"><div class="block__inner"><div class="figure-block"><div class="figure-block__text"><h2 id="3-auswerten-am-pc">3. Analyser sur le PC</h2>
+<p>La carte SD est insérée dans le PC. Le logiciel d'analyse eiNest importe les nouvelles données et montre combien
+d'œufs chaque poule a pondus.</p>
+<p class="buttons"><a href="../../fr/software/">En savoir plus sur le logiciel d'analyse →</a></p>
+</div><div class="figure-block__art art"><svg class="schema schema--auswerten" viewBox="0 0 820 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="schema-auswerten-title">
+  <title id="schema-auswerten-title">Schéma animé : le boîtier de commande eiNest est éteint, la carte SD retirée et insérée dans le PC ; le logiciel d’analyse importe les données, les barres des poules s’allongent. La carte SD contient le fichier eggs.txt avec le FeedCode en première ligne. Le logiciel d’analyse affiche les œufs par poule.</title>
+  <defs>
+    <linearGradient id="schema-auswerten-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f82e6"/>
+      <stop offset="1" stop-color="#2a52ad"/>
+    </linearGradient>
+    <filter id="schema-auswerten-soft" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1d2050" flood-opacity="0.22"/>
+    </filter>
+    <marker id="schema-auswerten-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7cb935"/>
+    </marker>
+  </defs>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" fill="#1d2050">
+    <!-- Steuerung des eiNest mit SD-Kartenlaufwerk -->
+    <g>
+      <rect x="30" y="52" width="196" height="112" rx="10" fill="#dfe2ea" stroke="#4b5065" stroke-width="2" filter="url(#schema-auswerten-soft)"/>
+      <rect x="42" y="64" width="140" height="56" rx="4" fill="#1d2050"/>
+      <rect x="46" y="68" width="132" height="48" rx="2" fill="url(#schema-auswerten-glass)"/>
+      <g font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="11" fill="#eef4ff">
+        <text x="52" y="86">06.12.26  16:30</text>
+        <text x="52" y="102">N1a 001 004</text>
+      </g>
+      <g fill="#4b5065">
+        <rect x="42" y="132" width="22" height="12" rx="3"/><rect x="70" y="132" width="22" height="12" rx="3"/><rect x="98" y="132" width="22" height="12" rx="3"/><rect x="126" y="132" width="22" height="12" rx="3"/><rect x="154" y="132" width="22" height="12" rx="3"/>
+      </g>
+      <rect class="w-screen-off" x="46" y="68" width="132" height="48" rx="2" fill="#0d1033"/>
+      <circle cx="204" cy="68" r="5" fill="#c3c7d3"/>
+      <circle class="w-power" cx="204" cy="68" r="3.4" fill="#58b947"/>
+      <rect x="200" y="84" width="8" height="40" rx="2" fill="#2f3346"/>
+      <text x="128" y="190" font-size="14" font-weight="700" text-anchor="middle">Boîtier de commande eiNest</text>
+      <text x="128" y="207" font-size="12.5" text-anchor="middle" fill="#565b70">éteindre d’abord</text>
+    </g>
+
+    <path d="M236 104H292" stroke="#7cb935" stroke-width="4" marker-end="url(#schema-auswerten-arrow)"/>
+
+    <!-- SD-Karten (eine im Gerät, eine zum Tauschen) -->
+    <g>
+      <rect data-detail="karte-tauschen" x="380" y="50" width="10" height="10" fill="none"/>
+      <path d="M318 46h44l12 12v88h-56z" fill="#3b4183" stroke="#1d2050" stroke-width="2" transform="translate(10 -8)" opacity="0.55"/>
+      <path d="M306 54h44l12 12v88h-56z" fill="#2b2f66" stroke="#1d2050" stroke-width="2" filter="url(#schema-auswerten-soft)"/>
+      <path d="M314 54v14M322 54v14M330 54v14M338 54v14" stroke="#f2c230" stroke-width="3"/>
+      <text x="334" y="118" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">eiNest</text>
+      <text x="334" y="134" font-size="10" fill="#e6e8f4" text-anchor="middle">SD</text>
+      <text x="334" y="186" font-size="14" font-weight="700" text-anchor="middle">Carte SD</text>
+    </g>
+
+    <!-- Datei eggs.txt -->
+    <g>
+      <rect data-detail="eggs-txt" x="384" y="282" width="10" height="10" fill="none"/>
+      <path d="M268 206h98l14 14v74h-112z" fill="#fff" stroke="#4b5065" stroke-width="2" filter="url(#schema-auswerten-soft)"/>
+      <path d="M366 206v14h14" fill="none" stroke="#4b5065" stroke-width="2"/>
+      <text x="278" y="224" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace">eggs.txt</text>
+      <g stroke="#b9bccb" stroke-width="4" stroke-linecap="round">
+        <path d="M280 262h76M280 274h64M280 286h70"/>
+      </g>
+    </g>
+    <g>
+      <rect data-detail="feedcode" x="384" y="239" width="10" height="10" fill="none"/>
+      <rect x="276" y="236" width="96" height="16" rx="3" fill="#f8f0dc" stroke="#d9b25a" stroke-width="1.5"/>
+      <text x="282" y="248" font-size="10.5" font-family="ui-monospace, Consolas, monospace" fill="#6b4e12">FeedCode …</text>
+    </g>
+    <path d="M334 194V204" stroke="#4b5065" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+    <path d="M392 104H520" stroke="#7cb935" stroke-width="4" marker-end="url(#schema-auswerten-arrow)"/>
+    <text x="456" y="92" font-size="12.5" text-anchor="middle" fill="#565b70">insérer dans le PC</text>
+
+    <!-- PC mit Auswertesoftware -->
+    <g>
+      <rect data-detail="software" x="796" y="18" width="10" height="10" fill="none"/>
+      <rect x="546" y="22" width="250" height="160" rx="8" fill="#2b2f66" stroke="#1d2050" stroke-width="2" filter="url(#schema-auswerten-soft)"/>
+      <rect x="556" y="32" width="230" height="140" fill="#fff"/>
+      <rect x="556" y="32" width="230" height="16" fill="#e6e8f4"/>
+      <text x="564" y="44" font-size="10" font-weight="700">eiNest – œufs par poule</text>
+      <g class="w-rows" font-size="9.5" fill="#1d2050">
+        <text x="564" y="66">001</text><rect x="588" y="58" width="84" height="9" rx="2" fill="#7cb935"/>
+        <text x="564" y="82">004</text><rect x="588" y="74" width="70" height="9" rx="2" fill="#7cb935"/>
+        <text x="564" y="98">012</text><rect x="588" y="90" width="76" height="9" rx="2" fill="#7cb935"/>
+        <text x="564" y="114">007</text><rect x="588" y="106" width="44" height="9" rx="2" fill="#7cb935"/>
+      </g>
+      <path d="M690 160V64M690 160H778" stroke="#b9bccb" stroke-width="1.5"/>
+      <path d="M692 140l12-14 12 6 12-24 12 10 12-18 12 8" fill="none" stroke="#2f8ad8" stroke-width="2.5" stroke-linejoin="round"/>
+      <g class="w-import">
+        <rect x="596" y="84" width="150" height="46" rx="4" fill="#fff" stroke="#2b2f66" stroke-width="2"/>
+        <text x="606" y="101" font-size="10.5" font-weight="700">Importation des données …</text>
+        <rect x="606" y="110" width="130" height="10" rx="3" fill="#e6e8f4"/>
+        <rect class="w-progress" x="606" y="110" width="130" height="10" rx="3" fill="#7cb935"/>
+      </g>
+      <g class="w-badge">
+        <rect x="700" y="40" width="76" height="20" rx="10" fill="#7cb935"/>
+        <text x="738" y="54" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">+ 128 œufs</text>
+      </g>
+      <path d="M526 182H816L800 198H542z" fill="#4b5065"/>
+      <rect x="770" y="184" width="26" height="5" rx="1.5" fill="#1d2050"/>
+      <text x="671" y="222" font-size="14" font-weight="700" text-anchor="middle">Logiciel d’analyse</text>
+      <text x="671" y="239" font-size="12.5" text-anchor="middle" fill="#565b70">affiche les données les plus récentes</text>
+    </g>
+  </g>
+
+  <!-- Die SD-Karte auf dem Weg: aus der Steuerung (Schlitz rechts) in den PC (Schlitz rechts im Gehäuse) -->
+  <g class="w-card">
+    <path d="M0 0h14l4 4v22h-18z" fill="#2b2f66" stroke="#fff" stroke-width="1.5"/>
+    <path d="M3 0v5M6.5 0v5M10 0v5" stroke="#f2c230" stroke-width="1.5"/>
+  </g>
+</svg>
+</div></div><details class="more"><summary class="more__summary">En savoir plus</summary><div class="more__body"><ul class="more__toc"><li><a href="#funktion-08--karte-tauschen" data-detail-link="karte-tauschen">Changer la carte SD</a></li><li><a href="#funktion-08--eggs-txt" data-detail-link="eggs-txt">Le fichier eggs.txt</a></li><li><a href="#funktion-08--feedcode" data-detail-link="feedcode">FeedCode : chaque carte est unique</a></li><li><a href="#funktion-08--software" data-detail-link="software">Logiciel d'analyse eiNest</a></li></ul><section class="more__item" id="funktion-08--karte-tauschen" data-block="funktion-08/karte-tauschen" data-detail="karte-tauschen" data-at="svg"><h3 class="more__title">Changer la carte SD</h3><p>La carte SD ne doit être retirée ou changée que lorsque l'alimentation est coupée, c'est-à-dire lorsque l'eiNest est
+éteint. Le plus simple est de l'échanger contre une deuxième carte SD eiNest fournie et de refermer aussitôt le
+couvercle du boîtier – pour le protéger de la poussière, de la saleté et de l'humidité.</p>
+</section><section class="more__item" id="funktion-08--eggs-txt" data-block="funktion-08/eggs-txt" data-detail="eggs-txt" data-at="svg"><h3 class="more__title">Le fichier eggs.txt</h3><p>Toutes les données se trouvent dans le fichier <code class="nowrap">eggs.txt</code> sur la carte SD. Le logiciel d'analyse l'importe
+automatiquement dès que la carte est insérée dans le PC. Les utilisateurs expérimentés peuvent aussi analyser
+eux-mêmes le fichier avec Excel ou un autre programme.</p>
+</section><section class="more__item" id="funktion-08--feedcode" data-block="funktion-08/feedcode" data-detail="feedcode" data-at="svg"><h3 class="more__title">FeedCode : chaque carte est unique</h3><p>La première ligne du fichier <code class="nowrap">eggs.txt</code> contient le « FeedCode » – un code d'identification que chaque carte SD reçoit
+lors de sa première utilisation dans l'eiNest. Grâce à lui, le logiciel reconnaît chaque carte sans ambiguïté. Vous
+pouvez ainsi utiliser plusieurs cartes SD dans plusieurs eiNest et les échanger entre eux sans que des données soient
+importées en double. Cette ligne ne doit être ni supprimée ni modifiée.</p>
+</section><section class="more__item" id="funktion-08--software" data-block="funktion-08/software" data-detail="software" data-at="svg"><h3 class="more__title">Logiciel d'analyse eiNest</h3><p>Le logiciel d'analyse eiNest fourni, pour PC sous Windows, présente la performance de ponte de chaque poule sous forme
+de tableau et de graphique. Dans la Gestion des transpondeurs, vous attribuez à chaque transpondeur son animal.</p>
+</section></div></details></div></section>
+<section class="block block--text" id="funktion-10" data-block="funktion-10"><div class="block__inner"><p>Voici à quoi cela ressemble lorsque la carte SD vient d'être lue : le logiciel a repris toutes les visites au nid
+depuis la dernière importation. Avec ▶, vous voyez comment la carte est lue ; avec « À essayer », vous regardez
+vous-même les poules.</p>
+<figure class="app-embed" data-app="{&quot;view&quot;:&quot;evaluation&quot;,&quot;period&quot;:&quot;all&quot;,&quot;select&quot;:&quot;001&quot;,&quot;start&quot;:&quot;import&quot;,&quot;tour&quot;:[{&quot;action&quot;:&quot;click&quot;,&quot;target&quot;:&quot;sd-card&quot;,&quot;demo&quot;:&quot;La carte SD de l'eiNest arrive dans le PC – le logiciel la lit aussitôt, sans autre clic.&quot;},{&quot;action&quot;:&quot;show&quot;,&quot;target&quot;:&quot;status&quot;,&quot;text&quot;:&quot;La carte SD est insérée, l'importation est terminée : ici figure la date jusqu'à laquelle vont les données.&quot;,&quot;demo&quot;:&quot;C'est fait : toutes les visites au nid depuis la dernière importation sont reprises. Vert signifie : complet.&quot;},{&quot;action&quot;:&quot;click&quot;,&quot;target&quot;:&quot;hen:005&quot;,&quot;text&quot;:&quot;Cliquez sur une poule, par exemple &lt;strong&gt;&lt;span class=\&quot;nowrap\&quot;&gt;24-CB152-VW&lt;/span&gt;&lt;/strong&gt; avec le transpondeur 005.&quot;,&quot;demo&quot;:&quot;Les nouveaux œufs sont déjà comptés. &lt;span class=\&quot;nowrap\&quot;&gt;24-CB152-VW&lt;/span&gt; est la pondeuse la plus régulière du cheptel.&quot;},{&quot;action&quot;:&quot;show&quot;,&quot;target&quot;:&quot;chart&quot;,&quot;text&quot;:&quot;Ici, vous voyez la performance de ponte de la poule semaine après semaine – les nouveaux œufs y sont déjà.&quot;,&quot;demo&quot;:&quot;Sa performance de ponte progresse : un œuf par semaine au début, nettement plus aujourd'hui – la ligne de tendance monte.&quot;}],&quot;info&quot;:[{&quot;at&quot;:&quot;status&quot;,&quot;title&quot;:&quot;Importation des données&quot;,&quot;text&quot;:&quot;Vert signifie : les données ont été entièrement importées. En passant la souris dessus, vous voyez les détails de la dernière importation.&quot;},{&quot;at&quot;:&quot;unassigned&quot;,&quot;title&quot;:&quot;Transpondeurs non encore assignés&quot;,&quot;text&quot;:&quot;Lorsqu'un transpondeur est reconnu pour la première fois, il figure ici jusqu'à ce que vous lui attribuiez un animal dans la Gestion des transpondeurs.&quot;}]}"><div class="app-embed__frame" style="aspect-ratio: 1233 / 902"><img class="app-embed__fallback" src="../../assets/images/software-tierliste.jpg" alt="Liste des animaux et évaluation dans le logiciel d'analyse eiNest" width="1233" height="902" loading="lazy" decoding="async"></div><figcaption>Le logiciel d'analyse avec des données d'exemple – à essayer</figcaption></figure>
+</div></section>
+<section class="block block--text" id="funktion-09" data-block="funktion-09"><div class="block__inner"><p class="buttons"><a href="../../fr/anleitungen/einest/">Vers le mode d'emploi →</a> <a href="../../fr/software/">Vers le logiciel d'analyse →</a></p>
+</div></section>
+
+  </main>
+  <footer class="site-footer">
+<section class="block block--cards" id="fuss-01" data-block="fuss-01"><div class="block__inner"><div class="cards"><article class="card"><h3 id="einest">eiNest</h3>
+<p>Le système électronique de nids-pièges avec logiciel d'analyse pour la gestion du cheptel et de la performance de ponte.</p>
+</article><article class="card"><h3 id="kontakt">Contact</h3>
+<p>eiNest · Dorfstraße 12 · 09322 Penig<br>E-mail : <a data-contact="&gt;2:=E@i6:}6DEo8&gt;I]56">eiNest<span class="contact-gap"> · </span>@<span class="contact-gap"> · </span>gmx<span class="contact-gap"> · </span>.de</a><br>Téléphone : <a class="contact-tel" data-contact="E6=iZch`fafdagha_">+49 17<span class="contact-gap"> · </span>2 75<span class="contact-gap"> · </span>28<span class="contact-gap"> · </span>92<span class="contact-gap"> · </span>0</a></p>
+</article></div></div></section>
+<section class="block block--text footer-legal" id="fuss-02" data-block="fuss-02"><div class="block__inner"><ul>
+<li>© eiNest</li>
+<li><a href="../../fr/impressum/">Mentions légales</a></li>
+<li><a href="../../fr/datenschutz/">Politique de confidentialité</a></li>
+<li><a href="../../fr/widerruf/">Droit de rétractation</a></li>
+</ul>
+</div></section>
+
+  </footer>
+  <button type="button" class="to-top" aria-label="Haut de page" title="Haut de page" hidden>
+    <svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><circle class="to-top__progress" cx="24" cy="24" r="22" pathLength="100"/></svg>
+    <svg class="to-top__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+  </button>
+</body>
+</html>

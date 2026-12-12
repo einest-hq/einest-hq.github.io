@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" width="160" height="110">
+  <rect x="6" y="18" width="148" height="86" rx="10" fill="#d8b47c" stroke="#8a6235" stroke-width="2"/>
+  <path d="M20 104V44a16 16 0 0 1 16 -16h88a16 16 0 0 1 16 16V104" fill="#4a3418"/>
+  <path d="M24 100l10-6M36 102l9-5M106 101l9-6M122 101l9-5" stroke="#d9b25a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Henne wie in den Animationen (src/figuren), beim Build eingesetzt -->
+  <g transform="translate(-165.3 -105.8) scale(0.63)">
+    <g stroke="#1f1f24" stroke-linejoin="round" stroke-linecap="round"><path d="M362 256C360 244 356 232 351 223C348 217 342 216 340 221C338 214 331 211 327 216C323 211 315 213 315 220C311 218 306 223 309 229C313 240 321 253 332 264Z" fill="#fff" stroke-width="2.5"/><path d="M340 221C344 233 349 244 355 254M327 216C331 230 337 244 344 258M315 220C320 234 326 247 336 261" fill="none" stroke="#1f1f24" stroke-width="1.4"/></g>
+<path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234Z" fill="#fff"/><path d="M333 290C338 302 352 310 372 312C394 313 416 306 430 292C438 282 440 272 440 266C436 286 420 300 396 304C372 307 348 302 333 290Z" fill="#e9ecf3"/><path d="M414 229L410 236C404 246 398 250 388 251C374 252 362 253 352 256C340 260 333 267 331 278C329 290 335 300 346 306Q352 312 358 310Q364 316 371 312Q378 317 385 312Q392 316 398 311Q405 313 410 308C428 300 440 286 440 268C440 254 436 244 436 234" fill="none" stroke="#1f1f24" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M419 276q3.5 3 7 0M427 288q3.5 3 7 0M413 291q3.5 3 7 0M360 260q3.5 3 7 0M372 258q3.5 3 7 0" fill="none" stroke="#a9afbf" stroke-width="1.3" stroke-linecap="round"/>
+<g stroke="#1f1f24" stroke-linejoin="round" stroke-linecap="round"><path d="M406 266C396 258 372 256 354 263C344 267 338 276 337 284L345 286C347 290 351 293 356 292L360 294C363 298 367 300 372 298L377 299C381 302 386 302 390 299C400 296 408 288 410 278C411 272 409 268 406 266Z" fill="#fff" stroke-width="2.2"/><path d="M404 273C392 267 370 267 352 275M356 292C356 285 359 280 364 277M372 298C372 291 375 286 380 283M390 299C390 293 392 289 396 286" fill="none" stroke="#1f1f24" stroke-width="1.3"/></g>
+<path d="M400 247C401 253 405 256 409 254C411 260 415 262 419 259C421 265 426 266 429 262C431 267 435 267 438 262" fill="none" stroke="#1f1f24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M416 212.5C411.5 207 413.5 200.5 419 201C418.5 195.5 425.5 193.5 428.5 198.5C430.5 193.5 438 194.5 438.2 200.5C442.5 200 445 205 441.5 209.5C433 207 424 208 416 212.5Z" fill="#e8402f" stroke="#1f1f24" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M411.5 225C410.5 212.5 418.5 205 429.5 205C440.5 205 447 213 446.5 223.5C446 233.5 438.5 240 429 240C419 240 412.2 234 411.5 225Z" fill="#fff" stroke="#1f1f24" stroke-width="2.5"/>
+<path d="M427 214C432 209.5 441 210.5 445.6 216.5L445.6 228C441.5 232.5 434.5 232.5 431 229C427 225.5 425 218.5 427 214Z" fill="#f5c2a9"/>
+<ellipse cx="426.5" cy="228.5" rx="3.8" ry="2.4" fill="#ff8f8a" opacity="0.6"/>
+<path d="M441 228.5C447.5 230.5 448.5 239.5 443.5 241.5C438.5 242.5 436.5 236.5 438.5 231Z" fill="#e8402f" stroke="#1f1f24" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M445 224.4C448.5 225 452 224.8 455 223.6C453 227 448.5 228.6 445.2 228Z" fill="#e7ad2e" stroke="#1f1f24" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M445 215.8C450.5 215.6 455 218.6 457 223.4C453.5 224.8 449 225 445 224.6Z" fill="#f7c948" stroke="#1f1f24" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="448.6" cy="218.4" r="0.7" fill="#1f1f24"/>
+<circle cx="435" cy="219" r="4.6" fill="#fff" stroke="#1f1f24" stroke-width="1.5"/><circle cx="436.2" cy="219.4" r="2.6" fill="#1f1f24"/><circle cx="437.2" cy="218.1" r="1" fill="#fff"/>
+  </g>
+  <!-- RFID-Antenne im Nestboden -->
+  <g fill="none" stroke="#c0743a" stroke-width="3" stroke-linecap="round">
+    <path d="M65 103q10-5 20 0"/><path d="M55 100q20-9 40 0"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="480 170 240 240" width="200" height="200">
+  <!-- Fuß mit Fußring und Transponder, wie in der Lupe der Animation „Im Nest“ (src/assets/svg/funktion.svg, gleiche
+       Zeichnung zwischen den Markern „fussring“; Test: tests/fussring.test.ts). Bild im Detail „Transponder am Fußring“. -->
+  <defs>
+    <clipPath id="lupe">
+      <circle cx="600" cy="290" r="112"/>
+    </clipPath>
+  </defs>
+  <circle cx="600" cy="290" r="115" fill="#fdf8ec"/>
+  <g clip-path="url(#lupe)">
+    <!-- fussring: Anfang -->
+    <g transform="translate(600 290)">
+      <!-- Boden mit Einstreu -->
+      <rect x="-120" y="38" width="240" height="90" fill="#efe1bd"/>
+      <path d="M-96 70l16-5M-70 96l14 4M-30 108l16-6M60 104l15 5M88 84l14-6M-104 104l12 6" stroke="#d9b25a" stroke-width="3" stroke-linecap="round"/>
+      <!-- Zehen hinter dem Lauf: hintere Zehe und äußere Vorderzehe -->
+      <g stroke-linecap="round" fill="none">
+        <path d="M-6 48L-60 66M6 46L78 50" stroke="#b8860b" stroke-width="16"/>
+        <path d="M-6 48L-60 66M6 46L78 50" stroke="#f2c230" stroke-width="11.5"/>
+        <path d="M-60 66l-12 5M78 50l12 1" stroke="#5b4a2a" stroke-width="5"/>
+      </g>
+      <!-- Lauf mit Schuppen -->
+      <path d="M-21 -18A21 5.5 0 0 1 21 -18" fill="none" stroke="#2d4f8f" stroke-width="3"/>
+      <path d="M-14 -130C-16 -60-16 0-13 46H13C16 0 16 -60 14 -130Z" fill="#f2c230" stroke="#b8860b" stroke-width="2.5"/>
+      <path d="M-12 -84q12 5 24 0M-12 -66q12 5 24 0M-12 -48q12 5 24 0M-12 -30q12 5 24 0M-12 16q12 5 24 0M-12 32q12 5 24 0" fill="none" stroke="#d29e10" stroke-width="1.6"/>
+      <!-- Zehen vor dem Lauf: mittlere und innere Vorderzehe, mit Krallen -->
+      <g stroke-linecap="round" fill="none">
+        <path d="M2 50L96 70M0 54L58 98" stroke="#b8860b" stroke-width="17"/>
+        <path d="M2 50L96 70M0 54L58 98" stroke="#f2c230" stroke-width="12.5"/>
+        <path d="M30 51q2 6 0 11M60 58q2 6 0 11M22 64q5 4 2 10M40 78q5 4 2 10" stroke="#d29e10" stroke-width="1.6"/>
+        <path d="M96 70l13 4M58 98l9 9" stroke="#5b4a2a" stroke-width="5.5"/>
+      </g>
+      <!-- Fußring: Farbe und Zahl des Jahres (24 = 2024, blau) -->
+      <path d="M-21 -18A21 5.5 0 0 0 21 -18V10A21 5.5 0 0 1 -21 10Z" fill="#4472c4" stroke="#2d4f8f" stroke-width="2"/>
+      <path d="M-15 -11V5" stroke="#fff" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+      <text x="-1" y="3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">24</text>
+      <!-- Transponder: Scheibe am Kabelbinder -->
+      <rect x="14" y="-11" width="11" height="9" rx="1.5" fill="#1b1b1f"/>
+      <path d="M25 -8l10 -4" stroke="#1b1b1f" stroke-width="2.5" stroke-linecap="round"/>
+      <ellipse cx="50" cy="-4" rx="29" ry="35" fill="#1b1b1f" stroke="#3b3b44" stroke-width="3"/>
+      <path d="M30 -22a26 32 0 0 1 22 -14" fill="none" stroke="#5a5a66" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Gefieder über dem Lauf -->
+      <path d="M-130 -96C-60 -78 -24 -70 0 -72S80 -80 130 -100V-130H-130Z" fill="#fff" stroke="#222" stroke-width="2.5"/>
+    </g>
+    <!-- fussring: Ende -->
+  </g>
+  <circle cx="600" cy="290" r="115" fill="none" stroke="#2b2f66" stroke-width="7"/>
+  <circle cx="600" cy="290" r="109" fill="none" stroke="#fff" stroke-opacity="0.6" stroke-width="2"/>
+</svg>
